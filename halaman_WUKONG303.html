@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#03180d" name="theme-color"/>
+<title>WUKONG303 - Beranda, Provider, Bonus &amp; Promosi</title>
+<link href="assets/css/style.css" rel="stylesheet"/><style>
+:root{--bg:#00180d;--panel:#062719;--panel2:#0a3821;--green:#00e45b;--green2:#168b42;--gold:#ffc928;--white:#f8fff9;--muted:#b9c9be}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 50% 0%,#063d1d 0,#00190e 45%,#00130a 100%);color:var(--white);padding-bottom:104px;overflow-x:hidden}
+button,a{-webkit-tap-highlight-color:transparent}
+.top-header{height:clamp(104px,15vw,176px);position:relative;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:8px clamp(15px,3vw,34px);background-image:
+linear-gradient(90deg, rgba(0,18,8,.35), rgba(0,24,10,.20)),
+url("assets/images/header-bg.jpg");
+background-size: cover;
+background-position: center 43%;
+.brand-logo.img{width:clamp(230px,36vw,390px);height:100%;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 4px #000)}
+.header-actions{display:flex;align-items:center;gap:clamp(12px,2.5vw,28px)}
+.icon-button{width:48px;height:48px;border:0;background:#00180dbb;color:#fff;border-radius:50%;font-size:27px;position:relative;cursor:pointer}
+.notification-dot{position:absolute;width:12px;height:12px;background:#f33;border-radius:50%;top:6px;right:7px;border:1px solid white}
+.profile-button{display:flex;align-items:center;gap:10px;border:1px solid #a8d3ad;border-radius:30px;padding:9px 13px;background:#00180dbb;color:white;font-size:clamp(13px,1.7vw,19px);font-weight:700;white-space:nowrap;cursor:pointer}
+.profile-button .person{font-size:27px}
+.hamburger{width:35px;height:30px;display:none;flex-direction:column;justify-content:space-around;background:none;border:0;cursor:pointer}
+.hamburger span{height:3px;width:100%;background:white;border-radius:4px}
+.promo-ticker{height:34px;background:#063a20;border-block:1px solid #267542;overflow:hidden;display:flex;align-items:center}
+.promo-text{white-space:nowrap;padding-left:100%;font-size:14px;font-weight:800;color:#ffe58a;animation:ticker 24s linear infinite}
+@keyframes ticker{to{transform:translateX(-100%)}}
+main{
+width:min(100%,1200px);
+margin:auto;
+padding:2px clamp(12px,2.2vw,25px) 35px;
+}
+
+.balance-panel{min-width:0;flex:1}
+.balance-panel{display:flex;align-items:center;gap:clamp(10px,2vw,22px);padding:15px clamp(12px,2.8vw,30px);min-height:116px;border:2px solid #4b9663;border-radius:25px;background:linear-gradient(110deg,#062316,#001b0e 65%,#06351d);box-shadow:inset 0 0 16px #3aa75a55,0 5px 14px #0009;margin:0 0 15px}
+.balance-info small{display:block;color:#d8e4dc;font-size:clamp(13px,1.6vw,18px);margin-bottom:5px}
+.balance-amount{font-size:clamp(19px,2.6vw,28px);font-weight:900;white-space:nowrap}
+.eye-button{background:none;border:0;color:white;font-size:30px;padding:5px;cursor:pointer}
+.balance-divider{height:70px;width:2px;background:#c0d2c5aa;margin:0 8px}
+.transaction-button{height:clamp(58px,7vw,82px);min-width:clamp(140px,22vw,265px);display:flex;align-items:center;justify-content:center;gap:10px;border-radius:23px;font-size:clamp(17px,2.3vw,27px);font-weight:900;text-decoration:none;white-space:nowrap}
+.deposit{background:linear-gradient(#fff17c,#ffbd00 58%,#e89b00);color:#171100;border:2px solid #ffdf52;box-shadow:0 0 13px #ffcb28}
+.withdraw{background:linear-gradient(#0b9d43,#00672c);color:white;border:2px solid #19f45e;box-shadow:0 0 14px #00e34c}
+.banner{width:100%;height:clamp(190px,30vw,350px);border:1px solid #338a4b;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #0009;background:#052513}
+.banner img{width:100%;height:100%;object-fit:cover;display:block}
+.categories{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(112px,15vw,160px);gap:12px;overflow-x:auto;padding:13px 2px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.categories::-webkit-scrollbar,.track-window::-webkit-scrollbar{display:none}
+.category{min-height:clamp(100px,12vw,135px);border:1px solid #398c50;border-radius:22px;background:linear-gradient(145deg,#073b22,#001b0e);box-shadow:inset 0 0 14px #2ba34b55,0 0 8px #1b7438;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center}
+.category .symbol{font-size:clamp(32px,4vw,48px);line-height:1.1;filter:drop-shadow(0 2px 2px #000)}
+.category strong{font-size:clamp(15px,1.8vw,20px)}
+.section{margin-top:27px}
+.section-heading{display:flex;align-items:center;gap:12px;margin:0 4px 15px}
+.section-heading h2{font-size:clamp(21px,2.7vw,32px);white-space:nowrap}
+.section-heading .rule{height:1px;background:linear-gradient(90deg,#4d865d,transparent);flex:1}
+.section-heading a{color:#d6e3d9;text-decoration:none;font-size:clamp(13px,1.5vw,17px);white-space:nowrap}
+.track-window{overflow-x:auto;overflow-y:hidden;width:100%;scrollbar-width:none;scroll-behavior:auto;touch-action:pan-x;overscroll-behavior-x:contain;cursor:grab;-webkit-overflow-scrolling:touch}
+.track-window:active{cursor:grabbing}
+.track{display:flex;gap:12px;width:max-content;will-change:scroll-position}
+.provider-card{width:clamp(150px,18vw,205px);height:clamp(100px,12vw,132px);flex:none;border:1px solid #72a957;border-radius:20px;background:linear-gradient(145deg,#123e25,#001b0d);box-shadow:inset 0 0 13px #60b64d66,0 0 9px #65b33d66;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-weight:900;font-size:clamp(17px,2vw,23px);color:#ffe69a;text-shadow:0 2px 3px #000}
+.provider-card:nth-child(2n){color:#fff}
+.game-card{width:clamp(165px,19vw,220px);flex:none;overflow:hidden;border-radius:17px;border:1px solid #8c6930;background:#10291c;box-shadow:0 3px 12px #0009}
+.game-card img{display:block;width:100%;height:clamp(130px,16vw,180px);object-fit:cover}
+.game-card p{font-size:14px;font-weight:800;text-align:center;padding:9px 4px}
+#live-chat{position:fixed;right:15px;bottom:clamp(88px,10vh,112px);z-index:40;background:linear-gradient(#0caa4c,#00632c);color:white;border:2px solid #d7c44b;border-radius:40px;padding:12px 17px;font-weight:900;font-size:18px;box-shadow:0 0 15px #00d64c99;cursor:pointer}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;height:88px;z-index:35;background:#001b0e;border-top:1px solid #2c7544;display:flex;justify-content:space-around;align-items:stretch;box-shadow:0 -4px 15px #0009;padding:5px 8px}
+.bottom-nav a{color:#f4fff6;text-decoration:none;font-weight:700;font-size:clamp(13px,1.6vw,18px);flex:1;max-width:210px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:20px}
+.bottom-nav .nav-icon{font-size:clamp(27px,3.3vw,39px);line-height:1}
+.bottom-nav a.active{background:linear-gradient(145deg,#0a7136,#003a1b);border:1px solid #2bea5e;box-shadow:inset 0 0 14px #00d64b77,0 0 10px #00d64b55;color:#fff}
+#sidebar{position:fixed;top:0;right:-340px;width:min(340px,88vw);height:100dvh;z-index:60;background:#092a19;padding:22px;box-shadow:-5px 0 20px #000b;transition:right .25s ease}
+#sidebar.active{right:0}
+#sidebar .close-menu{display:block;margin-left:auto;margin-bottom:20px;background:none;color:white;border:0;font-size:32px;cursor:pointer}
+#sidebar h3{margin-bottom:18px;color:var(--gold)}
+#sidebar label{display:block;margin:12px 0 6px}
+#sidebar input{width:100%;padding:12px;border:1px solid #47865b;border-radius:8px;background:#f7fff8;color:#142318}
+.side-actions{display:flex;gap:10px;margin-top:18px}
+.side-actions a{flex:1;text-align:center;text-decoration:none;padding:12px 6px;border-radius:10px;background:#17683a;color:white;font-weight:800}
+#overlay{display:none;position:fixed;inset:0;background:#0009;z-index:55}
+#overlay.active{display:block}
+footer{text-align:center;color:#9eaaa2;padding:25px 12px 105px;font-size:12px;line-height:1.8}
+footer a{color:#d8c35a}
+@media(min-width:760px){.categories{grid-auto-flow:initial;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-columns:initial;overflow:visible}.category{min-height:125px}}
+@media(max-width:560px){
+ .top-header{height:108px;padding:6px 12px}.brand-logo{width:min(55vw,245px)}.header-actions{gap:8px}.icon-button{width:38px;height:38px;font-size:22px}.profile-button{padding:7px 9px;gap:5px;font-size:12px}.profile-button .person{font-size:21px}
+ .balance-panel{min-height:96px;border-radius:19px;padding:10px 9px;gap:7px}.wallet-icon{font-size:34px}.balance-amount{font-size:17px}.balance-info small{font-size:12px}.eye-button{font-size:23px}.balance-divider{height:54px;margin:0 2px}.transaction-button{min-width:0;flex:1;height:57px;border-radius:16px;font-size:clamp(13px,3.6vw,17px);gap:4px}.banner{height:clamp(180px,54vw,260px);border-radius:14px}
+ .categories{grid-auto-columns:clamp(105px,28vw,135px);gap:10px}.category{min-height:105px;border-radius:18px}.section{margin-top:23px}.section-heading{gap:8px;margin-bottom:12px}.section-heading h2{font-size:21px}.provider-card{width:145px;height:100px;border-radius:16px}.game-card{width:clamp(145px,42vw,190px)}.game-card img{height:135px}#live-chat{bottom:98px;right:9px;padding:10px 13px;font-size:15px}.bottom-nav{height:82px;padding:4px 3px}.bottom-nav a{font-size:12px;border-radius:15px}.bottom-nav .nav-icon{font-size:29px}
+}
+@media(max-width:370px){.profile-button{font-size:11px}.profile-button .person{display:none}.balance-divider{display:none}.transaction-button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.promo-text{animation:none}}
+
+
+/* Revisi ukuran header, panel saldo, dan banner full-bleed */
+.top-header{
+  height:clamp(76px,10vw,104px);
+  min-height:76px;
+  padding:6px clamp(12px,2.4vw,28px);
+  gap:10px;
+  background-image:
+linear-gradient(90deg, rgba(0,18,8,.35), rgba(0,24,10,.20)),
+url("assets/images/header-bg.jpg");
+background-size: cover;
+background-position: center 43%;
+}
+.brand-logo{width:clamp(145px,25vw,265px);height:100%;max-height:82px;object-fit:contain;object-position:left center}
+.header-actions{gap:clamp(6px,1.4vw,14px);margin-left:auto}
+.profile-button{padding:7px 10px;font-size:clamp(12px,1.5vw,16px);gap:7px}
+.hamburger{display:flex;width:30px;height:26px;flex:none}
+.hamburger span{height:3px;border-radius:4px}
+.balance-panel{
+  display:grid;
+  grid-template-columns:auto minmax(75px,1fr) auto auto auto;
+  align-items:center;
+  gap:clamp(5px,1.2vw,12px);
+  min-height:0;
+  padding:8px clamp(8px,1.6vw,16px);
+  margin:0 0 12px;
+  border-width:1px;
+  border-radius:15px;
+}
+.wallet-icon{font-size:clamp(25px,4vw,34px)}
+.balance-info small{font-size:clamp(11px,1.25vw,14px);margin-bottom:2px}
+.balance-amount{font-size:clamp(14px,2vw,21px)}
+.eye-button{font-size:22px;padding:4px}
+.balance-divider{height:38px;width:1px;margin:0 2px}
+.transaction-button{
+  width:clamp(76px,15vw,155px);
+  min-width:0;
+  height:clamp(39px,5vw,50px);
+  padding:4px 7px;
+  gap:5px;
+  border-radius:13px;
+  font-size:clamp(12px,1.65vw,17px);
+  border-width:1px;
+}
+.banner{
+  width:100vw;
+  max-width:none;
+  height:clamp(170px,31vw,350px);
+  margin-left:calc(50% - 50vw);
+  border-left:0;
+  border-right:0;
+  border-radius:0;
+}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:center}
+@media(min-width:700px){
+  .top-header{height:92px;padding-inline:clamp(20px,3vw,42px)}
+  .brand-logo{width:260px}
+  .profile-button{padding:8px 13px}
+  .balance-panel{max-width:1160px;margin:0 auto 14px}
+}
+@media(max-width:430px){
+  body{padding-bottom:88px}
+  .top-header{height:72px;min-height:72px;padding:5px 10px}
+  .brand-logo{width:min(48vw,185px);max-height:62px}
+  .header-actions{gap:5px}
+  .profile-button{padding:6px 8px;font-size:11px;gap:5px}
+  .profile-button .person{font-size:17px}
+  .hamburger{width:26px;height:23px}
+  .balance-panel{grid-template-columns:24px minmax(68px,1fr) 24px auto auto;gap:4px;padding:7px 6px;border-radius:12px}
+  .wallet-icon{font-size:23px}
+  .balance-info small{font-size:10px}
+  .balance-amount{font-size:clamp(12px,3.5vw,15px)}
+  .eye-button{font-size:18px;padding:2px}
+  .balance-divider{height:30px;margin:0}
+  .transaction-button{width:clamp(68px,21vw,92px);height:37px;padding:3px 4px;font-size:11px;gap:3px;border-radius:10px}
+  .transaction-button span{font-size:13px}
+  .banner{height:clamp(160px,48vw,220px)}
+}
+@media(max-width:350px){
+  .balance-panel{grid-template-columns:20px minmax(55px,1fr) 20px auto auto;gap:3px;padding-inline:4px}
+  .transaction-button{width:65px;font-size:10px}
+  .balance-amount{font-size:12px}
+  .profile-button span:nth-child(2){max-width:70px;overflow:hidden;text-overflow:ellipsis}
+}
+
+
+/* Revisi akhir: header tanpa profil, kategori bergambar, dan banner swipe */
+.top-header{height:clamp(66px,8vw,88px);min-height:66px;padding:5px clamp(10px,2.2vw,24px);}
+.brand-logo{width:clamp(150px,23vw,245px);max-height:70px;object-fit:contain;object-position:left center}
+.header-actions{margin-left:auto;display:flex;align-items:center;justify-content:flex-end}
+.hamburger{display:flex;width:30px;height:25px}
+.banner.banner-carousel{position:relative;width:100vw;max-width:none;height:clamp(165px,31vw,340px);margin-left:calc(50% - 50vw);border:2px solid #22df68;border-radius:12px;overflow:hidden;background:#03180d;touch-action:pan-y;}
+.banner-slides{position:absolute;inset:0;display:flex;transition:transform .55s ease;}
+.banner-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s ease;display:block}
+.banner-slide.active{opacity:1}
+.banner-indicators{position:absolute;left:0;right:0;bottom:7px;display:flex;justify-content:center;gap:7px;z-index:2}
+.banner-indicators button{width:7px;height:7px;padding:0;border:1px solid #fff;background:#ffffff77;border-radius:50%}
+.banner-indicators button.active{width:20px;border-radius:10px;background:#21e56a;border-color:#21e56a}
+.categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:initial;grid-auto-columns:initial;gap:clamp(4px,1vw,10px);overflow:visible;padding:10px 0 3px;width:100%}
+.category{min-width:0;min-height:clamp(74px,9vw,100px);padding:5px 2px 6px;border:1px solid #398c50;border-radius:clamp(10px,1.5vw,17px);gap:3px;text-decoration:none;color:#fff;overflow:hidden}
+.category-image{display:block;width:clamp(30px,5.4vw,55px);height:clamp(30px,5.4vw,55px);object-fit:contain;filter:drop-shadow(0 2px 3px #0009)}
+.category strong{font-size:clamp(9px,1.35vw,15px);line-height:1.05;white-space:normal;text-align:center;overflow-wrap:anywhere}
+@media(max-width:430px){
+ .top-header{height:66px;min-height:66px;padding:4px 10px}.brand-logo{width:min(48vw,175px);max-height:58px}.hamburger{width:27px;height:23px}
+ .banner.banner-carousel{height:clamp(155px,47vw,215px);border-radius:10px}
+ .categories{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding-top:8px}
+ .category{min-height:76px;border-radius:11px;padding:4px 1px;gap:3px}
+ .category-image{width:clamp(27px,8vw,38px);height:clamp(27px,8vw,38px)}
+ .category strong{font-size:clamp(8px,2.5vw,11px);line-height:1.05}
+}
+@media(max-width:350px){.category strong{font-size:8px}.category{min-height:70px}.category-image{width:27px;height:27px}}
+@media(prefers-reduced-motion:reduce){.banner-slide{transition:none}}
+
+
+/* Revisi navigasi bawah menyatu dan kategori ringkas */
+.categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:row;grid-auto-columns:unset;gap:clamp(4px,1vw,10px);overflow:visible;padding:10px 1px 4px}
+.category{min-width:0;min-height:clamp(68px,8vw,104px);padding:5px 2px;border-radius:clamp(9px,1.3vw,16px);gap:4px}
+.category-image{width:clamp(25px,4.2vw,45px);height:clamp(25px,4.2vw,45px);object-fit:contain}
+.category strong{font-size:clamp(8px,1.15vw,13px);line-height:1.05}
+.bottom-nav{left:10px;right:10px;bottom:7px;width:auto;height:64px;padding:3px;gap:0;justify-content:stretch;align-items:stretch;border:1px solid #b18a28;border-radius:14px;background:linear-gradient(180deg,#062b18,#00170c);box-shadow:0 -2px 15px #0009,0 0 10px #00d64b33;overflow:hidden}
+.bottom-nav a{flex:1;min-width:0;max-width:none;height:100%;border-radius:0;font-size:clamp(9px,1.15vw,12px);gap:2px;padding:3px 1px;color:#fff3c5}
+.bottom-nav a+a{border-left:1px solid #8d742b66}
+.bottom-nav .nav-icon{display:block;width:clamp(21px,2.7vw,29px);height:clamp(21px,2.7vw,29px);object-fit:contain;filter:drop-shadow(0 0 3px #e4b63e88)}
+.bottom-nav a.active{border:0;border-radius:10px;background:linear-gradient(145deg,#236b31,#07351b);box-shadow:inset 0 0 10px #f0c54a55,0 0 7px #00d64b55;color:#ffe28a}
+@media(min-width:700px){.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:min(680px,calc(100% - 32px));height:68px}.bottom-nav a{font-size:13px}.bottom-nav .nav-icon{width:29px;height:29px}}
+@media(max-width:430px){.categories{gap:4px;padding-top:8px}.category{min-height:72px;border-radius:10px;padding:4px 1px;gap:3px}.category-image{width:clamp(24px,7vw,32px);height:clamp(24px,7vw,32px)}.category strong{font-size:clamp(7px,2.3vw,10px)}.bottom-nav{height:57px;left:7px;right:7px;bottom:5px}.bottom-nav a{font-size:9px}.bottom-nav .nav-icon{width:23px;height:23px}}
+
+
+/* ===== Kategori dan navigasi bawah mengikuti foto referensi ===== */
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.categories{
+  display:grid !important;
+  grid-auto-flow:column !important;
+  grid-template-columns:none !important;
+  grid-auto-columns:clamp(100px,24vw,170px) !important;
+  gap:clamp(9px,2.2vw,16px) !important;
+  width:100%;
+  overflow-x:auto !important;
+  overflow-y:hidden;
+  padding:12px 2px 10px !important;
+  scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.categories::-webkit-scrollbar{display:none}
+.category{
+  min-width:0 !important;
+  width:100%;
+  min-height:clamp(100px,22vw,155px) !important;
+  padding:10px 6px !important;
+  gap:8px !important;
+  border:1px solid #398c50 !important;
+  border-radius:clamp(14px,2.6vw,22px) !important;
+  background:linear-gradient(145deg,rgba(12,65,39,.96),rgba(0,25,14,.98)) !important;
+  box-shadow:inset 0 0 15px #35b96733,0 0 7px #168b4244 !important;
+  scroll-snap-align:start;
+  flex-shrink:0;
+}
+.category-image{
+  width:clamp(38px,8vw,62px) !important;
+  height:clamp(38px,8vw,62px) !important;
+  object-fit:contain;
+  filter:drop-shadow(0 2px 4px #000b);
+}
+.category strong{
+  font-size:clamp(12px,2.2vw,17px) !important;
+  line-height:1.15 !important;
+  white-space:normal;
+  overflow-wrap:normal;
+}
+.bottom-nav{
+  position:fixed !important;
+  left:clamp(10px,3.2vw,23px) !important;
+  right:clamp(10px,3.2vw,23px) !important;
+  bottom:calc(7px + env(safe-area-inset-bottom)) !important;
+  transform:none !important;
+  width:auto !important;
+  height:clamp(62px,14.5vw,100px) !important;
+  padding:5px 7px !important;
+  display:flex !important;
+  justify-content:space-around !important;
+  align-items:stretch !important;
+  gap:2px !important;
+  border:1.5px solid #b18a28 !important;
+  border-radius:clamp(18px,4vw,30px) !important;
+  background:linear-gradient(180deg,rgba(5,43,25,.98),rgba(0,20,11,.99)) !important;
+  box-shadow:0 -3px 16px #000b,0 0 12px #00d64b22,inset 0 1px 5px #e5c45a22 !important;
+  overflow:hidden;
+  z-index:50;
+}
+.bottom-nav a{
+  flex:1 1 0 !important;
+  min-width:0 !important;
+  max-width:none !important;
+  height:100% !important;
+  padding:4px 2px !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:3px !important;
+  border:0 !important;
+  border-radius:clamp(12px,2.5vw,19px) !important;
+  color:#f4dfa0 !important;
+  font-size:clamp(10px,2vw,15px) !important;
+  font-weight:700;
+  text-align:center;
+  text-decoration:none;
+}
+.bottom-nav a+a{border-left:0 !important}
+.bottom-nav .nav-icon{
+  display:block !important;
+  width:clamp(25px,5.3vw,39px) !important;
+  height:clamp(25px,5.3vw,39px) !important;
+  object-fit:contain;
+  filter:drop-shadow(0 0 4px #e8bd4c99);
+}
+.bottom-nav a.active{
+  border:1px solid #c49b36 !important;
+  border-radius:clamp(12px,2.5vw,19px) !important;
+  background:linear-gradient(145deg,#176b36,#07351c) !important;
+  box-shadow:inset 0 0 13px #f0c54a55,0 0 9px #00d64b55 !important;
+  color:#ffe58a !important;
+}
+@media(min-width:700px){
+  .bottom-nav{
+    left:50% !important;
+    right:auto !important;
+    transform:translateX(-50%) !important;
+    width:min(680px,calc(100% - 44px)) !important;
+    height:76px !important;
+  }
+}
+@media(max-width:430px){
+  .categories{
+    grid-template-columns:none !important;
+    grid-auto-flow:column !important;
+    grid-auto-columns:clamp(100px,25vw,125px) !important;
+    gap:9px !important;
+    padding:10px 2px 9px !important;
+  }
+  .category{min-height:clamp(100px,29vw,120px) !important}
+  .category-image{width:clamp(38px,10vw,46px) !important;height:clamp(38px,10vw,46px) !important}
+  .category strong{font-size:clamp(11px,3vw,13px) !important}
+  .bottom-nav{
+    height:64px !important;
+    left:10px !important;
+    right:10px !important;
+    bottom:calc(6px + env(safe-area-inset-bottom)) !important;
+  }
+  .bottom-nav a{font-size:10px !important;gap:2px !important}
+  .bottom-nav .nav-icon{width:27px !important;height:27px !important}
+}
+
+
+
+/* ===== Halaman provider, bonus, dan promosi yang terintegrasi ===== */
+.page-view{display:none}
+.page-view.is-active{display:block}
+.integrated-page{
+  width:min(100%,1200px);
+  min-height:48vh;
+  margin:0 auto;
+  padding:clamp(20px,3vw,34px) clamp(12px,2.2vw,25px) 38px;
+}
+.integrated-heading{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:0 4px 22px;
+}
+.integrated-heading h1{
+  color:#fff2b5;
+  font-size:clamp(22px,3vw,32px);
+  line-height:1.2;
+  white-space:nowrap;
+  text-shadow:0 2px 10px #d39c2c55;
+}
+.integrated-heading-mark{
+  width:10px;height:28px;flex:none;border-radius:8px;
+  background:linear-gradient(180deg,#ffe58a,#c58b1d);
+  box-shadow:0 0 10px #e4b63e88;
+}
+.integrated-heading-line{
+  height:1px;flex:1;
+  background:linear-gradient(90deg,#ad893d88,transparent);
+}
+.integrated-providers-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));
+  gap:clamp(12px,2vw,20px);
+}
+.integrated-provider-card{
+  min-width:0;min-height:138px;padding:16px 12px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  border:1px solid #8d7135;border-radius:18px;
+  background:linear-gradient(145deg,#12442a,#052416 72%,#03180f);
+  box-shadow:inset 0 0 15px #5a9e4b22,0 4px 14px #0006;
+  color:#ffe8a0;font-weight:800;text-align:center;
+}
+.integrated-provider-logo{
+  width:100%;height:72px;display:flex;align-items:center;justify-content:center;
+}
+.integrated-provider-logo img{
+  display:block;max-width:100%;max-height:68px;width:auto;height:auto;object-fit:contain;
+}
+.integrated-logo-placeholder{
+  color:#f5d36a;font-size:17px;letter-spacing:1.4px;
+  text-shadow:0 0 8px #d6a83c88;
+}
+.integrated-offers-list{
+  width:min(100%,820px);margin:0 auto;
+  display:grid;grid-template-columns:1fr;gap:14px;
+}
+.integrated-offer-card{
+  padding:clamp(17px,3vw,24px);
+  border:1px solid #8d7135;border-radius:18px;
+  background:linear-gradient(145deg,rgba(13,62,37,.98),rgba(3,29,18,.98));
+  box-shadow:inset 0 0 16px #5a9e4b1c,0 4px 14px #0006;
+}
+.integrated-offer-card h2{
+  margin:0 0 9px;color:#ffdf83;
+  font-size:clamp(17px,2.2vw,21px);line-height:1.3;
+}
+.integrated-offer-card p{
+  color:#e4eee5;font-size:clamp(14px,1.8vw,16px);line-height:1.65;
+}
+.bottom-nav a[aria-current="page"]{
+  border:1px solid #c49b36 !important;
+  border-radius:clamp(12px,2.5vw,19px) !important;
+  background:linear-gradient(145deg,#176b36,#07351c) !important;
+  box-shadow:inset 0 0 13px #f0c54a55,0 0 9px #00d64b55 !important;
+  color:#ffe58a !important;
+}
+@media(max-width:520px){
+  .integrated-providers-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .integrated-provider-card{min-height:124px;padding:12px 8px;border-radius:15px;font-size:14px}
+  .integrated-provider-logo{height:64px}
+  .integrated-provider-logo img{max-height:60px}
+}
+
+
+/* ===== Modul Deposit, Withdraw, dan Riwayat Transaksi terintegrasi ===== */
+.transaction-page{width:min(100%,720px);margin:0 auto;padding:clamp(18px,3vw,28px) 14px 42px}
+.transaction-page .member-info{background:linear-gradient(135deg,rgba(2,48,28,.96),rgba(3,25,17,.96));border:1px solid rgba(99,226,145,.48);border-radius:14px;padding:14px 16px;margin-bottom:18px;color:#f5e8b0;line-height:1.7;box-shadow:0 5px 18px #0005}
+.transaction-page .nav-tabs{display:flex;gap:8px;margin-bottom:20px}
+.transaction-page .nav-tab{flex:1;min-width:0;padding:13px 5px;text-align:center;font-weight:800;font-size:clamp(12px,3.4vw,15px);color:#f8e9b0;background:linear-gradient(145deg,#073c27,#062619);border:1px solid #39945b;border-radius:12px;cursor:pointer}
+.transaction-page .nav-tab.active{color:#302300;background:linear-gradient(135deg,#fff0a1,#d8a92f);border:1px solid #fff0a1;box-shadow:0 0 13px #d5a83266}
+.transaction-page .transaction-panel{display:none;background:linear-gradient(145deg,rgba(2,48,28,.96),rgba(1,25,17,.96));border:1px solid rgba(99,226,145,.48);border-radius:16px;padding:17px 15px;box-shadow:0 8px 24px #0006}
+.transaction-page .transaction-panel.active{display:block}
+.transaction-page form label{display:block;margin-top:14px;font-weight:700;color:#f4e6b2}
+.transaction-page form input[type=text],.transaction-page form input[type=number],.transaction-page form input[type=password],.transaction-page form select,.transaction-page form textarea{width:100%;padding:12px;margin-top:7px;border-radius:9px;border:1px solid #3e8b5d;background:#061d14;color:#fff;font-size:15px;outline:none}
+.transaction-page form input:focus,.transaction-page form select:focus,.transaction-page form textarea:focus{border-color:#f5d66e;box-shadow:0 0 0 2px #f5d66e22}
+.transaction-page form input[readonly]{color:#d8e9dc;background:#10291d}
+.transaction-page form label:has(input[type=radio]){display:inline-flex;align-items:center;gap:7px;margin:8px 14px 8px 0}
+.transaction-page .preset-amounts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.transaction-page .preset-amount{flex:1 1 28%;padding:11px 5px;text-align:center;font-weight:800;font-size:13px;color:#ffe9a0;background:linear-gradient(145deg,#0c5934,#07351f);border:1px solid #398c58;border-radius:9px;cursor:pointer}
+.transaction-page .preset-amount:hover{background:linear-gradient(145deg,#d5a52b,#fff0a0);color:#302300}
+.transaction-page .btn-submit{width:100%;margin-top:22px;padding:14px 12px;border-radius:28px;border:2px solid #f7df86;background:linear-gradient(135deg,#0a9b4b,#05612f);color:white;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 4px 15px #00a34b44}
+.transaction-page #qrisContainer{color:#fff;text-align:center;margin-top:20px}
+.transaction-page #qrisContainer img{max-width:230px;width:100%;border-radius:12px}
+.transaction-page #sectionStatus h3{color:#ffc928;margin-bottom:14px}
+.transaction-page #transactionFilter{width:100%;padding:10px;margin:7px 0 14px;border-radius:8px;border:1px solid #3e8b5d;background:#061d14;color:white}
+.transaction-page .table-wrap{width:100%;overflow-x:auto;border:1px solid #397a50;border-radius:10px}
+.transaction-page .transaction-table{width:100%;min-width:460px;border-collapse:collapse;background:#062519;color:#f5fff7;font-size:13px}
+.transaction-page .transaction-table th{background:linear-gradient(135deg,#0b7540,#064326);color:#ffe89a;text-align:left;padding:12px 10px}
+.transaction-page .transaction-table td{padding:11px 10px;border-top:1px solid #286342}
+.transaction-page .transaction-table tbody tr:nth-child(even){background:#ffffff08}
+.transaction-page .status-pill{display:inline-block;padding:4px 8px;border-radius:20px;font-size:11px;font-weight:800;background:#254c35;color:#c8ffd9}
+.transaction-page .status-pill.pending{background:#66521c;color:#ffedaa}
+.transaction-page .status-pill.failed{background:#642b2b;color:#ffd0d0}
+.transaction-page .empty-row{text-align:center;color:#cbd8ce}
+@media(max-width:420px){.transaction-page .nav-tabs{gap:6px}.transaction-page .nav-tab{padding:12px 3px}.transaction-page .member-info{font-size:13px}}
+
+
+
+/* ===== Tampilan Withdraw: struktur mengikuti referensi, warna tetap tema WUKONG303 ===== */
+.transaction-page.withdraw-mode .member-info{display:block}
+.transaction-page.withdraw-mode .integrated-heading h1{color:#ffe58a}
+.transaction-page.withdraw-mode .nav-tabs{margin-bottom:16px}
+.transaction-page.withdraw-mode #sectionWithdraw{
+  padding:18px 16px 22px;
+  background:linear-gradient(155deg,rgba(7,54,32,.98),rgba(1,25,16,.99));
+  border-color:rgba(99,226,145,.55);
+}
+.withdraw-profile{display:flex;align-items:center;gap:12px;margin:2px 0 10px;color:#f8fff9}
+.withdraw-profile-icon,.withdraw-bank-icon{width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px;border-radius:50%;color:#ffe58a;background:linear-gradient(145deg,#176b3c,#07351d);border:1px solid #b99536;font-size:22px}
+.withdraw-profile-name{font-size:clamp(18px,4vw,23px);font-weight:800;letter-spacing:.3px}
+.withdraw-balance{display:flex;align-items:center;gap:9px;margin:4px 0 18px 54px;color:#e8f4eb;font-size:14px}
+.withdraw-balance strong{font-size:clamp(20px,5vw,27px);color:#fff}
+.withdraw-section-label{display:flex;align-items:center;gap:10px;margin:12px 0 12px;color:#f5e6b1;font-size:clamp(17px,4vw,21px);font-weight:800}
+.withdraw-bank-row{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.withdraw-bank-row select{flex:1;min-width:0;width:100%;padding:15px 14px!important;border-radius:12px!important;border:1px solid #398c58!important;background:#082b1b!important;color:#fff!important;font-size:16px!important}
+.withdraw-progress-title{margin:24px 0 12px;color:#f5e6b1 !important;border-radius:12px !important}
+.category-image{width:clamp(43px,12vw,58px) !important;height:clamp(43px,12vw,58px) !important;object-fit:contain !important}
+.category strong{font-size:clamp(11px,3vw,13px) !important}
+@media(min-width:700px){
+ .categories{grid-auto-flow:initial !important;grid-template-columns:repeat(6,minmax(0,1fr)) !important;grid-auto-columns:initial !important;overflow:visible !important}
+ .category{min-height:112px !important}
+}
+@media(max-width:380px){.categories{grid-auto-columns:88px !important}.category{min-height:82px !important}}
+
+
+
+/* ===== Shared WUKONG303 homepage design copied from index.html ===== */
+
+:root{
+  --bg:#06170f;--panel:#0d2b1c;--panel2:#123b27;--green:#168344;
+  --gold:#e8c45c;--white:#f7f7f2;--muted:#b7c8bd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);padding-bottom:76px}
+header-image{height:64px;position:sticky;top:0;z-index:30;background:#092719;
+ display:flex;align-items:center;justify-content:space-between;padding:0 16px;
+ box-shadow:0 3px 12px #0009;border-bottom:1px solid #24613d}
+.logo-image{height:42px;max-width:72%;object-fit:contain}
+.hamburger{width:34px;height:28px;display:flex;flex-direction:column;justify-content:space-between;
+ cursor:pointer;background:none;border:0;padding:2px}
+.hamburger span{height:4px;width:100%;background:white;border-radius:5px}
+.promo-ticker{height:36px;background:#10432b;border-block:1px solid #286c42;overflow:hidden;display:flex;align-items:center}
+.promo-text{white-space:nowrap;padding-left:100%;font-weight:700;font-size:14px;animation:ticker 24s linear infinite}
+@keyframes ticker{to{transform:translateX(-100%)}}
+main{width:min(100%,1200px);margin:0 auto;padding:clamp(12px,2.2vw,26px) clamp(12px,2.4vw,28px) 32px}
+.hero-area{display:flex;flex-direction:column;align-items:center;width:100%;max-width:1160px;margin:0 auto}
+.banner{position:relative;height:clamp(190px,29vw,360px);width:100%;max-height:360px;
+ border-radius:13px;overflow:hidden;background:#071d13;border:1px solid #328c53;
+ box-shadow:0 8px 24px #0008}
+.banner-image{display:block;width:100%;height:100%;object-fit:cover}
+.banner-copy{position:absolute;inset:auto 12px 12px;width:calc(100% - 24px);
+ text-align:center;text-shadow:0 2px 5px #000}
+.banner-copy p{font-size:clamp(16px,2.1vw,25px);font-weight:700;margin:0}
+.banner-buttons{display:flex;justify-content:center;align-items:center;gap:clamp(12px,2vw,22px);
+ width:100%;margin-top:clamp(12px,1.8vw,18px)}
+.banner-buttons a{display:inline-flex;align-items:center;justify-content:center;
+ width:clamp(132px,18vw,190px);min-height:52px;padding:12px 20px;border-radius:40px;
+ text-decoration:none;color:white;font-size:clamp(17px,1.8vw,21px);font-weight:800;
+ background:linear-gradient(#168a43,#075126);border:2px solid var(--gold);box-shadow:0 3px 12px #0008}
+.section{margin-top:clamp(22px,3vw,34px)}
+.section-heading{display:flex;align-items:center;gap:9px;margin:0 2px 12px}
+.section-heading h2{font-size:clamp(19px,2.2vw,28px);white-space:nowrap}
+.section-heading .rule{height:1px;background:linear-gradient(90deg,#36764b,transparent);flex:1}
+.section-heading a{font-size:clamp(13px,1.2vw,15px);color:#d5e1d8;text-decoration:none;white-space:nowrap}
+
+/* Phone: a single swipeable category row. */
+.categories{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(108px,29vw,140px);
+ grid-template-rows:1fr;gap:clamp(9px,1.8vw,14px);overflow-x:auto;overflow-y:hidden;
+ padding:3px 2px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.categories::-webkit-scrollbar,.track::-webkit-scrollbar{display:none}
+.category{width:auto;min-width:0;min-height:clamp(96px,26vw,118px);border:1px solid #34864e;border-radius:16px;
+ background:linear-gradient(145deg,#103c26,#071d13);box-shadow:inset 0 0 12px #1d713b66,0 0 8px #1a7c3b55;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;padding:8px;scroll-snap-align:start}
+.category .symbol{font-size:clamp(30px,7vw,42px);line-height:1.1}
+.category strong{font-size:clamp(13px,3.5vw,15px);white-space:nowrap}
+.marquee-section{overflow:hidden}
+.track-window{overflow-x:auto;overflow-y:hidden;width:100%;-webkit-overflow-scrolling:touch;
+ scrollbar-width:none;scroll-behavior:auto;touch-action:pan-x;overscroll-behavior-x:contain;cursor:grab}
+.track-window::-webkit-scrollbar{display:none}
+.track-window:active{cursor:grabbing}
+.track{display:flex;gap:12px;width:max-content;will-change:scroll-position}
+.provider-track{animation:none;transform:none}
+.provider-card{width:clamp(138px,18vw,190px);height:clamp(94px,12vw,126px);flex:none;border:1px solid #55985a;border-radius:17px;
+ background:linear-gradient(145deg,#123e29,#061b11);box-shadow:inset 0 0 12px #3d9b4a66,0 0 9px #438b3c55;
+ display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-weight:900;
+ font-size:clamp(16px,1.7vw,20px);letter-spacing:.3px;color:#f5e7ad}
+.provider-card:nth-child(3n){color:#f6d66e}
+.game-track{animation:none;transform:none}
+.game-card{width:clamp(132px,18vw,205px);flex:none;overflow:hidden;border-radius:13px;
+ border:1px solid #8c6930;background:#10291c;box-shadow:0 3px 12px #0008}
+.game-art{height:clamp(120px,17vw,190px);display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:10px;font-size:clamp(28px,4vw,40px);font-weight:900;color:#ffe39a;
+ background:radial-gradient(circle at 50% 25%,#a66a23,#5a1b16 52%,#160d12)}
+.game-card:nth-child(2n) .game-art{background:radial-gradient(circle at 50% 25%,#f0b33c,#692c18 55%,#160d12)}
+.game-card:nth-child(3n) .game-art{background:radial-gradient(circle at 50% 25%,#8c63d5,#30215f 55%,#100e20)}
+.game-card p{font-size:13px;font-weight:700;text-align:center;padding:9px 4px}
+#live-chat{position:fixed;right:clamp(10px,2vw,24px);bottom:clamp(82px,9vh,100px);z-index:40;background:#087b3b;color:white;
+ border:2px solid #d8c35a;border-radius:40px;padding:12px 17px;font-weight:800;
+ box-shadow:0 0 14px #e0b94a88}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;height:66px;z-index:35;background:#171b18;
+ display:flex;justify-content:space-around;align-items:center;border-top:1px solid #333}
+.bottom-nav a{color:#aab0ac;text-decoration:none;font-weight:700;font-size:14px;min-width:25%;text-align:center;padding:12px 4px}
+.bottom-nav a.active{color:var(--gold)}
+#sidebar{position:fixed;top:0;right:-320px;width:min(320px,86vw);height:100dvh;z-index:60;
+ background:#10291c;padding:22px;box-shadow:-5px 0 20px #000b;transition:right .25s ease}
+#sidebar.active{right:0}
+#sidebar .close-menu{display:block;margin-left:auto;margin-bottom:20px;background:none;color:white;border:0;font-size:28px}
+#sidebar h3{margin-bottom:18px;color:var(--gold)}
+#sidebar label{display:block;margin:12px 0 6px}
+#sidebar input{width:100%;padding:12px;border:0;border-radius:7px}
+#sidebar .side-actions{display:flex;gap:10px;margin-top:18px}
+#sidebar .side-actions a{flex:1;text-align:center;text-decoration:none;padding:11px 6px;border-radius:8px;background:#17683a;color:white;font-weight:700}
+#overlay{display:none;position:fixed;inset:0;background:#0008;z-index:55}
+#overlay.active{display:block}
+footer{text-align:center;color:#9eaaa2;padding:25px 12px 95px;font-size:12px;line-height:1.8}
+footer a{color:#d8c35a}
+@media(min-width:700px){
+ header{height:76px;padding-inline:clamp(22px,4vw,56px)}
+ .logo{height:48px;max-width:360px}
+ .hamburger{width:40px;height:32px}
+ .promo-ticker{height:42px}
+ .promo-text{font-size:16px}
+ main{padding-top:24px}
+ .categories{grid-auto-flow:initial;grid-template-columns:repeat(6,minmax(0,1fr));
+   grid-auto-columns:initial;overflow:visible}
+ .category{min-height:clamp(112px,13vw,150px)}
+ .section{margin-top:34px}
+ .bottom-nav{height:72px}
+ .bottom-nav a{font-size:16px}
+}
+@media(min-width:1100px){
+ main{padding-inline:32px}
+ .hero-area{max-width:1080px}
+ .banner{height:340px}
+ .categories{gap:16px}
+ .category{min-height:145px}
+ .provider-card{width:190px;height:126px}
+}
+@media(max-width:380px){
+ header{padding-inline:12px}
+ .banner{height:190px}
+ .banner-buttons a{width: min(42vw,150px);min-width:0;min-height:48px;padding-inline:12px}
+ .categories{grid-auto-columns:108px}
+ .category{min-height:96px}
+ #live-chat{padding:10px 13px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .promo-text,.track{animation:none}
+}
+
+.track-window{scrollbar-width:none}
+.track-window::-webkit-scrollbar{display:none}
+.track>*{scroll-snap-align:start}
+
+
+/* Revisi visual: logo foto, banner carousel, kategori gambar, navigasi emas */
+body{padding-bottom:88px}
+header{
+    height:58px;
+    background:#061b11 url("assets/images/header-bg.jpg") center/cover no-repeat;
+}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#03170dcc,#03170d66);pointer-events:none}
+.logo{position:relative;z-index:1;height:43px;max-width:min(68%,260px);object-fit:contain;object-position:left center}
+.hamburger{position:relative;z-index:2;width:30px;height:25px}
+.hamburger span{height:3px;background:#f3d36e;box-shadow:0 0 5px #d9a92c}
+.hero-area{width:100vw;max-width:none;margin-left:calc(50% - 50vw)}
+.banner{width:100%;height:clamp(175px,27vw,330px);max-height:330px;border:2px solid #35d987;border-left:0;border-right:0;border-radius:0;box-shadow:0 0 12px #18b86b66;touch-action:pan-y;user-select:none}
+.banner-slides,.banner-image{position:absolute;inset:0;width:100%;height:100%}
+.banner-image{object-fit:cover;opacity:0;transition:opacity .55s ease}
+.banner-image.is-active{opacity:1}
+.banner-copy{display:none}
+.banner-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:32px;height:42px;border:1px solid #e7c45b;border-radius:9px;background:#00190db8;color:#f6d56c;font-size:30px;line-height:1;cursor:pointer}
+.banner-arrow.prev{left:8px}.banner-arrow.next{right:8px}
+.banner-dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:7px;z-index:2}
+.banner-dot{width:7px;height:7px;border:0;border-radius:50%;background:#d8d8d899;padding:0}
+.banner-dot.active{width:19px;border-radius:8px;background:#f2cb54}
+.categories{grid-auto-columns:clamp(88px,22vw,112px);gap:8px;padding:2px 2px 10px}
+.category{min-height:clamp(82px,20vw,100px);padding:6px 4px;gap:4px;border-radius:12px}
+.category-image{width:clamp(43px,12vw,58px);height:clamp(43px,12vw,58px);object-fit:contain;display:block;filter:drop-shadow(0 2px 4px #d9a52c55)}
+.category strong{font-size:clamp(11px,3vw,13px)}
+.bottom-nav{left:10px;right:10px;bottom:8px;width:auto;max-width:760px;margin:0 auto;height:62px;padding:4px 5px;justify-content:space-between;gap:2px;border:1px solid #b38b2d;border-radius:15px;background:linear-gradient(180deg,#092719f5,#03150df7);box-shadow:0 3px 18px #000b,inset 0 0 12px #b88b2b22}
+.bottom-nav a{flex:1;min-width:0;height:52px;padding:5px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#e8c45c;font-size:10px;line-height:1.05;border-radius:10px}
+.bottom-nav a svg{width:22px;height:22px;fill:none;stroke:#e8c45c;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 3px #b98a22)}
+.bottom-nav a:first-child svg{fill:#e8c45c;stroke:#e8c45c}
+.bottom-nav a.active{background:linear-gradient(145deg,#176b39,#07351e);color:#ffdf76;box-shadow:inset 0 0 10px #e9c34d66,0 0 7px #24c76b66}
+.bottom-nav a.active svg{stroke:#ffdf76}
+@media(min-width:700px){header{height:68px}.logo{height:48px}.categories{grid-auto-flow:initial;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-columns:initial;overflow:visible}.category{min-height:112px}.bottom-nav{height:66px}.bottom-nav a{height:56px;font-size:12px}.bottom-nav a svg{width:24px;height:24px}}
+@media(max-width:380px){.categories{grid-auto-columns:88px}.category{min-height:82px}.bottom-nav{left:7px;right:7px;height:58px}.bottom-nav a{height:49px;font-size:9px}.bottom-nav a svg{width:20px;height:20px}}
+
+
+/* Sinkronisasi header, foto logo, dan navigasi dengan halaman WUKONG303 */
+.top-header{height:clamp(66px,8vw,88px);min-height:66px;position:sticky;top:0;z-index:30;
+ display:flex;align-items:center;justify-content:space-between;padding:5px clamp(10px,2.2vw,24px);
+}
+.brand-logo{position:relative;z-index:1;width:clamp(150px,23vw,245px);height:100%;max-height:70px;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 4px #000)}
+.header-actions{margin-left:auto;display:flex;align-items:center;justify-content:flex-end}
+.hamburger{display:flex;width:30px;height:25px;position:relative;z-index:2}
+.bottom-nav{left:10px;right:10px;bottom:7px;width:auto;height:64px;padding:3px;gap:0;justify-content:stretch;align-items:stretch;border:1px solid #b18a28;border-radius:14px;background:linear-gradient(180deg,#062b18,#00170c);box-shadow:0 -2px 15px #0009,0 0 10px #00d64b33;overflow:hidden}
+.bottom-nav a{flex:1;min-width:0;max-width:none;height:100%;border-radius:0;font-size:clamp(9px,1.15vw,12px);gap:2px;padding:3px 1px;color:#fff3c5}
+@media(max-width:430px){.top-header{height:66px;min-height:66px;padding:4px 10px}.brand-logo{width:min(48vw,175px);max-height:58px}.hamburger{width:27px;height:23px}}
+.bottom-nav a+a{border-left:1px solid #8d742b66}
+.bottom-nav a svg{display:block;width:clamp(21px,2.7vw,29px);height:clamp(21px,2.7vw,29px);object-fit:contain;filter:drop-shadow(0 0 3px #e4b63e88)}
+.bottom-nav a.active{border:0;border-radius:10px;background:linear-gradient(145deg,#236b31,#07351b);box-shadow:inset 0 0 10px #f0c54a55,0 0 7px #00d64b55;color:#ffe28a}
+@media(min-width:700px){.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:min(680px,calc(100% - 32px));height:68px}.bottom-nav a{font-size:13px}.bottom-nav a svg{width:29px;height:29px}}
+@media(max-width:430px){.bottom-nav{height:57px;left:7px;right:7px;bottom:5px}.bottom-nav a{font-size:9px}.bottom-nav a svg{width:23px;height:23px}}
+
+
+/* ===== NAVIGASI INDEX SAMA DENGAN WUKONG303 ===== */
+
+body {
+    padding-bottom: 100px !important;
+}
+
+.bottom-nav {
+    position: fixed !important;
+    left: 10px !important;
+    right: 10px !important;
+    bottom: calc(7px + env(safe-area-inset-bottom)) !important;
+    width: auto !important;
+    height: 64px !important;
+    padding: 5px 7px !important;
+
+    display: flex !important;
+    justify-content: space-around !important;
+    align-items: stretch !important;
+    gap: 2px !important;
+
+    border: 1.5px solid #b18a28 !important;
+    border-radius: 20px !important;
+
+    background: linear-gradient(
+        180deg,
+        rgba(5,43,25,.98),
+        rgba(0,20,11,.99)
+    ) !important;
+
+    box-shadow:
+        0 -3px 16px #000b,
+        0 0 12px #00d64b22,
+        inset 0 1px 5px #e5c45a22 !important;
+
+    overflow: hidden;
+    z-index: 50;
+}
+
+.bottom-nav a {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    height: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+
+    padding: 4px 2px !important;
+    border: 0 !important;
+    border-radius: 15px !important;
+
+    color: #f4dfa0 !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+}
+
+.bottom-nav svg {
+    display: block !important;
+    width: 27px !important;
+    height: 27px !important;
+    fill: none !important;
+    stroke: #ffd34d !important;
+    stroke-width: 2 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+    filter: drop-shadow(0 0 4px #e8bd4c99);
+}
+
+.bottom-nav a.active {
+    border: 1px solid #c49b36 !important;
+    border-radius: 15px !important;
+
+    background: linear-gradient(
+        145deg,
+        #176b36,
+        #07351c
+    ) !important;
+
+    box-shadow:
+        inset 0 0 13px #f0c54a55,
+        0 0 9px #00d64b55 !important;
+
+    color: #ffe58a !important;
+}
+
+@media(min-width:700px) {
+    .bottom-nav {
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
+        width: min(680px, calc(100% - 44px)) !important;
+        height: 76px !important;
+    }
+
+    .bottom-nav a {
+        font-size: 15px !important;
+    }
+
+    .bottom-nav svg {
+        width: 35px !important;
+        height: 35px !important;
+    }
+  }
+
+/* KATEGORI HORIZONTAL */
+body section:first-of-type {
+    display: flex;
+    flex-direction: row;
+    gap: 9px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 12px 10px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+body section:first-of-type::-webkit-scrollbar {
+    display: none;
+}
+
+body section:first-of-type .category {
+    flex: 0 0 85px;
+    min-width: 85px;
+    height: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    border-radius: 19px;
+}
+
+.category-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+
+/* PENYESUAIAN PROPORSI BANNER: mengikuti gambar 1536 x 768 (rasio 2:1) */
+#promoBanner.banner {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: 2 / 1 !important;
+    overflow: hidden !important;
+    position: relative !important;
+}
+#promoBanner .banner-slides,
+#promoBanner .banner-image {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+#promoBanner .banner-image {
+    object-fit: contain !important;
+    object-position: center center !important;
+}
+@media (max-width: 430px) {
+    #promoBanner.banner {
+        width: 100vw !important;
+        aspect-ratio: 2 / 1 !important;
+        height: auto !important;
+        max-height: none !important;
+    }
+}
+
+/* ===== FINISHING BERANDA WUKONG303 ===== */
+.banner-buttons {
+  display:flex !important;
+  justify-content:center !important;
+  align-items:center !important;
+  gap:12px !important;
+  margin-top:8px !important;
+  transform:translateY(-5px);
+  padding:0 10px !important;
+}
+.banner-buttons a {
+  flex:0 1 145px !important;
+  width:145px !important;
+  min-width:0 !important;
+  min-height:46px !important;
+  padding:8px 12px !important;
+  border-radius:28px !important;
+  font-size:15px !important;
+  line-height:1.1 !important;
+  letter-spacing:.2px;
+}
+.categories-section {
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  gap:8px !important;
+  overflow-x:auto !important;
+  overflow-y:hidden !important;
+  padding:2px 10px 9px !important;
+  margin-top:-6px !important;
+  scrollbar-width:none !important;
+  -webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
+}
+.categories-section::-webkit-scrollbar {display:none !important}
+.categories-section > .category {
+  flex:0 0 100px !important;
+  width:100px !important;
+  min-width:100px !important;
+  height:104px !important;
+  min-height:104px !important;
+  margin:0 !important;
+  padding:5px 4px !important;
+  gap:3px !important;
+  scroll-snap-align:start;
+}
+.categories-section .category-image {
+  display:block !important;
+  width:68px !important;
+  height:68px !important;
+  max-width:100% !important;
+  object-fit:contain !important;
+}
+.categories-section .category strong {
+  font-size:11px !important;
+  line-height:1.1 !important;
+}
+.categories-section + .section,
+.categories-section ~ .section {
+  margin-top:18px !important;
+}
+.section {
+  margin-top:18px !important;
+}
+.section-heading {
+  margin-bottom:9px !important;
+}
+@media (max-width:430px) {
+  .banner-buttons a {
+    flex-basis: min(40vw,145px) !important;
+    width:min(40vw,145px) !important;
+    min-height:45px !important;
+    font-size:14px !important;
+  }
+  .categories-section > .category {
+    flex-basis:96px !important;
+    width:96px !important;
+    min-width:96px !important;
+    height:100px !important;
+    min-height:100px !important;
+  }
+  .categories-section .category-image {
+    width:68px !important;
+    height:68px !important;
+  }
+}
+
+
+
+/* PENYESUAIAN KATEGORI: kotak sedikit lebih ramping, gambar lebih besar */
+.categories-section {
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  gap:8px !important;
+  overflow-x:auto !important;
+  overflow-y:hidden !important;
+  padding:3px 10px 10px !important;
+  scrollbar-width:none !important;
+  -webkit-overflow-scrolling:touch !important;
+}
+.categories-section > .category {
+  flex:0 0 88px !important;
+  width:88px !important;
+  min-width:88px !important;
+  height:98px !important;
+  min-height:98px !important;
+  padding:4px 3px !important;
+  gap:2px !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+.categories-section .category-image {
+  display:block !important;
+  width:76px !important;
+  height:76px !important;
+  max-width:100% !important;
+  object-fit:contain !important;
+  flex:0 0 76px !important;
+}
+.categories-section .category strong {
+  font-size:10px !important;
+  line-height:1.05 !important;
+  white-space:nowrap !important;
+}
+@media (max-width:430px) {
+  .categories-section > .category {
+    flex-basis:88px !important;
+    width:88px !important;
+    min-width:88px !important;
+    height:98px !important;
+    min-height:98px !important;
+  }
+  .categories-section .category-image {
+    width:76px !important;
+    height:76px !important;
+  }
+}
+
+/* Provider: kartu horizontal, gambar memenuhi seluruh permukaan kartu */
+.provider-track {
+  display: flex !important;
+  flex-direction: row !important;
+  width: max-content !important;
+  gap: 14px !important;
+}
+.provider-card {
+  flex: 0 0 clamp(138px, 43vw, 190px) !important;
+  width: clamp(138px, 43vw, 190px) !important;
+  height: clamp(94px, 29vw, 126px) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-radius: 17px !important;
+}
+.provider-card img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: fill !important;
+  border: 0 !important;
+  border-radius: inherit !important;
+}
+.provider-copy {
+  display: flex;
+  flex: none;
+  gap: 14px;
+}
+
+
+/* ===== FIX PROVIDER GAME: horizontal, otomatis dan perlahan ===== */
+#providerSlider.track-window {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    box-sizing: border-box !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch;
+}
+#providerSlider.track-window::-webkit-scrollbar { display: none !important; }
+#providerSlider .provider-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 14px !important;
+    width: max-content !important;
+    min-width: max-content !important;
+    animation: none !important;
+    transform: none !important;
+}
+#providerSlider .provider-card {
+    display: block !important;
+    flex: 0 0 clamp(150px, 42vw, 190px) !important;
+    width: clamp(150px, 42vw, 190px) !important;
+    min-width: clamp(150px, 42vw, 190px) !important;
+    height: auto !important;
+    aspect-ratio: 1.45 / 1 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    border: 1px solid #b99536 !important;
+    border-radius: 16px !important;
+    background: #082718 !important;
+    box-shadow: 0 0 9px #438b3c55 !important;
+}
+#providerSlider .provider-card img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border: 0 !important;
+    border-radius: inherit !important;
+}
+#providerSlider .provider-copy {
+    display: flex !important;
+    flex: none !important;
+    flex-direction: row !important;
+    gap: 14px !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    #providerSlider { scroll-behavior: auto !important; }
+}
+
+/* ===== Member-only balance placement ===== */
+#page-home > .balance-panel {
+    display: grid;
+    grid-template-columns: auto minmax(75px, 1fr) auto auto auto;
+    align-items: center;
+    gap: clamp(5px, 1.2vw, 12px);
+    width: 100%;
+    margin: 0 auto 12px;
+    transform: none !important;
+    position: relative;
+    z-index: 5;
+}
+@media (max-width: 430px) {
+    #page-home > .balance-panel {
+        grid-template-columns: 24px minmax(68px, 1fr) 24px auto auto;
+        gap: 4px;
+        padding: 7px 6px;
+        border-radius: 12px;
+    }
+}
+@media (max-width: 350px) {
+    #page-home > .balance-panel {
+        grid-template-columns: 20px minmax(55px, 1fr) 20px auto auto;
+        gap: 3px;
+        padding-inline: 4px;
+    }
+}
+/* Member page content sections stay hidden until selected in bottom navigation. */
+.page-view { display: none; }
+.page-view.is-active { display: block; }
+</style></head>
+<body>
+<header class="top-header">
+<img alt="WUKONG303" class="brand-logo" src="./assets/images/logo.png"/>
+<div class="header-actions">
+<button aria-expanded="false" aria-label="Buka menu" class="hamburger" id="hamburgerBtn" type="button">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
+<main aria-label="Beranda WUKONG303" class="page-view is-active" id="page-home"><section aria-label="Informasi saldo" class="balance-panel">
+<div class="wallet-icon">▱</div>
+<div class="balance-info"><small>Saldo Anda</small><div class="balance-amount" id="balanceAmount">Rp 1.000.000</div></div>
+<button aria-label="Sembunyikan saldo" class="eye-button" id="toggleBalance">◉</button>
+<div class="balance-divider"></div>
+<a aria-label="Buka halaman Deposit" class="transaction-button deposit" data-transaction-tab="deposit" href="#page-transaksi"><span>▣</span> Deposit</a>
+<a aria-label="Buka halaman Withdraw" class="transaction-button withdraw" data-transaction-tab="withdraw" href="#page-transaksi"><span>▱</span> Withdraw</a>
+</section><section class="hero-area">
+<div aria-label="Banner promosi" class="banner" id="promoBanner">
+<div class="banner-slides">
+<img alt="Banner WUKONG303 1" class="banner-image is-active" src="./assets/images/wukong-banner-1.jpg"/>
+<img alt="Banner WUKONG303 2" class="banner-image" src="./assets/images/wukong-banner-2.jpg"/>
+<img alt="Banner WUKONG303 3" class="banner-image" src="./assets/images/wukong-banner-3.jpg"/>
+<img alt="Banner WUKONG303 4" class="banner-image" src="./assets/images/wukong-banner-4.jpg"/>
+</div>
+<button aria-label="Banner sebelumnya" class="banner-arrow prev" type="button">‹</button>
+<button aria-label="Banner berikutnya" class="banner-arrow next" type="button">›</button>
+<div class="banner-dots">
+<button aria-label="Banner 1" class="banner-dot active" type="button"></button>
+<button aria-label="Banner 2" class="banner-dot" type="button"></button>
+<button aria-label="Banner 3" class="banner-dot" type="button"></button>
+<button aria-label="Banner 4" class="banner-dot" type="button"></button>
+</div>
+</div>
+</section><div class="promo-ticker"><div class="promo-text">SELAMAT DATANG DI WUKONG303 • INFORMASI DAN PROMOSI TERBARU</div></div><section class="categories-section">
+<div class="category">
+<img alt="Slot" class="category-image" src="./assets/images/slot.png"/>
+<strong>Slot</strong>
+</div>
+<div class="category">
+<img alt="Fishing" class="category-image" src="./assets/images/fishing.png"/>
+<strong>Fishing</strong>
+</div>
+<div class="category">
+<img alt="Casino" class="category-image" src="./assets/images/casino.png"/>
+<strong>Casino</strong>
+</div>
+<div class="category">
+<img alt="Lottery" class="category-image" src="./assets/images/Lottery.png"/>
+<strong>Lottery</strong>
+</div>
+<div class="category">
+<img alt="Arcade" class="category-image" src="./assets/images/arcade.png"/>
+<strong>Arcade</strong>
+</div>
+<div class="category">
+<img alt="Live Casino" class="category-image" src="./assets/images/live_casino.png"/>
+<strong>Live Casino</strong>
+</div>
+</section><section class="section marquee-section">
+<div class="section-heading"><h2>Provider Game</h2><span class="rule"></span><a href="#page-game">Lihat Semua ›</a></div>
+<div aria-label="Daftar provider game" class="track-window" id="providerSlider">
+<div class="track provider-track">
+<div class="provider-card"><img alt="Pragmatic Play" src="assets/images/pragmatic.png"/></div>
+<div class="provider-card"><img alt="PG Soft" src="assets/images/pgsoft.png"/></div>
+<div class="provider-card"><img alt="JILI" src="assets/images/jili.png"/></div>
+<div class="provider-card"><img alt="SpadeGaming" src="assets/images/spadegaming.png"/></div>
+<div class="provider-card"><img alt="Sigma" src="assets/images/sigma.png"/></div>
+<div class="provider-card"><img alt="Space Gaming" src="assets/images/spacegaming.png"/></div>
+<div class="provider-card"><img alt="Microgaming" src="assets/images/microgaming.png"/></div>
+<div class="provider-card"><img alt="Joker Gaming" src="assets/images/jokergaming.png"/></div>
+<!-- Duplikat daftar untuk membuat perulangan gerakan tanpa jeda -->
+<div aria-hidden="true" class="provider-copy">
+<div class="provider-card"><img alt="Pragmatic Play" src="assets/images/pragmatic.png"/></div>
+<div class="provider-card"><img alt="PG Soft" src="assets/images/pgsoft.png"/></div>
+<div class="provider-card"><img alt="JILI" src="assets/images/jili.png"/></div>
+<div class="provider-card"><img alt="SpadeGaming" src="assets/images/spadegaming.png"/></div>
+<div class="provider-card"><img alt="Sigma" src="assets/images/sigma.png"/></div>
+<div class="provider-card"><img alt="Space Gaming" src="assets/images/spacegaming.png"/></div>
+<div class="provider-card"><img alt="Microgaming" src="assets/images/microgaming.png"/></div>
+<div class="provider-card"><img alt="Joker Gaming" src="assets/images/jokergaming.png"/></div>
+</div>
+</div>
+</div>
+</section><section class="section marquee-section">
+<div class="section-heading"><h2>🔥 Game Populer</h2><span class="rule"></span><a href="#page-game">Lihat Semua ›</a></div>
+<div aria-label="Daftar game populer, dapat digeser" class="track-window">
+<div class="track game-track">
+<article class="game-card"><div class="game-art">GOLDEN<br/>WUKONG</div><p>Golden Wukong</p></article>
+<article class="game-card"><div class="game-art">🐉</div><p>Dragon Treasure</p></article>
+<article class="game-card"><div class="game-art">GATES OF<br/>OLYMPUS</div><p>Gates of Olympus</p></article>
+<article class="game-card"><div class="game-art">💗<br/>SWEET BONANZA</div><p>Sweet Bonanza</p></article>
+<article class="game-card"><div class="game-art">MAHJONG</div><p>Mahjong Ways</p></article>
+<article class="game-card"><div class="game-art">GOLDEN<br/>WUKONG</div><p>Golden Wukong</p></article>
+<article class="game-card"><div class="game-art">🐉</div><p>Dragon Treasure</p></article>
+<article class="game-card"><div class="game-art">GATES OF<br/>OLYMPUS</div><p>Gates of Olympus</p></article>
+<article class="game-card"><div class="game-art">💗<br/>SWEET BONANZA</div><p>Sweet Bonanza</p></article>
+<article class="game-card"><div class="game-art">MAHJONG</div><p>Mahjong Ways</p></article>
+</div>
+</div>
+</section><section class="section" style="margin-top:30px">
+<div class="section-heading"><h2>Cara Main</h2><span class="rule"></span></div>
+<p style="color:#bdc9c0;line-height:1.7">Informasi panduan dan ketentuan penggunaan situs.</p>
+</section></main>
+<section aria-labelledby="page-game-title" class="integrated-page page-view" id="page-game">
+<div class="integrated-heading">
+<span aria-hidden="true" class="integrated-heading-mark"></span>
+<h1 id="page-game-title">Provider Game</h1>
+<span aria-hidden="true" class="integrated-heading-line"></span>
+</div>
+<div aria-label="Daftar provider game" class="integrated-providers-grid">
+<article aria-label="Pragmatic Play" class="integrated-provider-card" tabindex="0">
+<div class="integrated-provider-logo"><img alt="Pragmatic Play" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Pragmatic_Play_Logo.svg/2560px-Pragmatic_Play_Logo.svg.png"/></div>
+<span>Pragmatic Play</span>
+</article>
+<article aria-label="PG Soft" class="integrated-provider-card" tabindex="0">
+<div class="integrated-provider-logo"><img alt="PG Soft" src="https://www.pgsoft.com/img/logos/pgsoft-logo.png"/></div>
+<span>PG Soft</span>
+</article>
+<article aria-label="Joker Gaming" class="integrated-provider-card" tabindex="0">
+<div class="integrated-provider-logo"><img alt="Joker Gaming" src="https://www.jokergaming.com/images/logo.png"/></div>
+<span>Joker</span>
+</article>
+<article aria-label="Habanero" class="integrated-provider-card" tabindex="0">
+<div class="integrated-provider-logo integrated-logo-placeholder">HABANERO</div>
+<span>Habanero</span>
+</article>
+<article aria-label="Spadegaming" class="integrated-provider-card" tabindex="0">
+<div class="integrated-provider-logo"><img alt="Spadegaming" src="https://spadegaming.com/assets/img/logo.png"/></div>
+<span>Spadegaming</span>
+</article>
+</div>
+</section>
+<section aria-labelledby="page-bonus-title" class="integrated-page page-view" id="page-bonus">
+<div class="integrated-heading">
+<span aria-hidden="true" class="integrated-heading-mark"></span>
+<h1 id="page-bonus-title">Bonus</h1>
+<span aria-hidden="true" class="integrated-heading-line"></span>
+</div>
+<div class="integrated-offers-list">
+<article class="integrated-offer-card">
+<h2>Bonus Referral</h2>
+<p>Dapatkan bonus tambahan setiap kali Anda mengajak teman untuk bergabung dan bermain di WUKONG3030.</p>
+</article>
+<article class="integrated-offer-card">
+<h2>Program Loyalitas</h2>
+<p>Kumpulkan poin setiap deposit dan putaran game yang Anda mainkan, tukarkan dengan hadiah menarik!</p>
+</article>
+<article class="integrated-offer-card">
+<h2>Bonus Harian</h2>
+<p>Bonus deposit harian 10% untuk semua game slot.</p>
+</article>
+</div>
+</section>
+<section aria-labelledby="page-promosi-title" class="integrated-page page-view" id="page-promosi">
+<div class="integrated-heading">
+<span aria-hidden="true" class="integrated-heading-mark"></span>
+<h1 id="page-promosi-title">Promosi</h1>
+<span aria-hidden="true" class="integrated-heading-line"></span>
+</div>
+<div class="integrated-offers-list">
+<article class="integrated-offer-card">
+<h2>Bonus Pendaftaran 100%</h2>
+<p>Dapatkan bonus deposit pertama hingga 100% untuk member baru yang bergabung hari ini.</p>
+</article>
+<article class="integrated-offer-card">
+<h2>Cashback Mingguan 10%</h2>
+<p>Cashback mingguan hingga 10% untuk seluruh permainan, tingkatkan keseruan bermain Anda setiap minggu.</p>
+</article>
+<article class="integrated-offer-card">
+<h2>Turnamen Slot</h2>
+<p>Bergabung dalam turnamen slot dengan hadiah jutaan rupiah setiap bulan.</p>
+</article>
+</div>
+</section>
+<section aria-label="Deposit, Withdraw, dan Riwayat Transaksi" class="page-view transaction-page" id="page-transaksi">
+<div class="integrated-heading">
+<span aria-hidden="true" class="integrated-heading-mark"></span>
+<h1>Deposit, Withdraw &amp; Transaksi</h1>
+<span aria-hidden="true" class="integrated-heading-line"></span>
+</div>
+<div aria-atomic="true" aria-live="polite" class="member-info">
+<div><strong>ID Member:</strong> 123456789</div>
+<div><strong>Saldo:</strong> Rp 5.000.000</div>
+<div><strong>Rekening:</strong> BCA - 1234567890 a/n Nama Member</div>
+</div>
+<nav aria-label="Navigasi transaksi" class="nav-tabs" role="tablist">
+<div aria-controls="sectionDeposit" aria-selected="true" class="nav-tab active" id="tabDeposit" onclick="wukongSwitchTransaction('deposit')" role="tab" tabindex="0">Deposit</div>
+<div accesskey="if(event.key==='Enter')wukongSwitchTransaction('withdraw')" aria-controls="sectionWithdraw" aria-selected="false" class="nav-tab" id="tabWithdraw" onclick="wukongSwitchTransaction('withdraw')" role="tab" tabindex="0">Withdraw</div>
+<div accesskey="if(event.key==='Enter') wukongSwitchTransaction('status')" aria-controls="sectionStatus" aria-selected="false" class="nav-tab" id="tabStatus" onclick="wukongSwitchTransaction('status')" role="tab" tabindex="0">Cek Status Transaksi</div>
+</nav>
+<section aria-labelledby="tabDeposit" class="transaction-panel active" id="sectionDeposit" role="tabpanel">
+<form id="depositForm">
+<label><input checked="" name="depositMethod" type="radio" value="otomatis"/> Otomatis</label>
+<label><input disabled="" name="depositMethod" type="radio" value="manual"/> Manual (coming soon)</label>
+<div id="depositBankSection" style="margin-top:15px;">
+<label for="bankSelect">Pilih Bank:</label>
+<select id="bankSelect" required="">
+<option value="qris">QRIS</option>
+</select>
+</div>
+<label for="depositAmount">Masukkan nominal deposit</label>
+<input id="depositAmount" max="50000000" min="25000" placeholder="Minimal 25.000 - Maks 50.000.000" required="" type="number"/>
+<div class="preset-amounts">
+<div class="preset-amount">25.000</div>
+<div class="preset-amount">50.000</div>
+<div class="preset-amount">100.000</div>
+<div class="preset-amount">150.000</div>
+<div class="preset-amount">200.000</div>
+<div class="preset-amount">250.000</div>
+</div>
+<div aria-label="Peringatan kode unik deposit" class="deposit-unique-warning" role="note">
+<strong>PERINGATAN:</strong> Wajib Menggunakan Kode Unik 999/998 Saat Melakukan Deposit
+      </div>
+<label for="promoSelect">Pilih Promo (opsional)</label>
+<select id="promoSelect">
+<option value="">-- Pilih Promo --</option>
+<option value="20new">Bonus Deposit 20% Khusus Member Baru</option>
+<option value="10all">Bonus Deposit Harian 10% ALL GAME</option>
+</select>
+<label for="notes">Keterangan (opsional)</label>
+<textarea id="notes" placeholder="Keterangan" rows="3"></textarea>
+<button class="btn-submit" type="submit">Deposit</button>
+</form>
+<div id="qrisContainer" style="text-align:center; margin-top:20px; display:none;">
+<p>Scan kode QR di bawah untuk pembayaran:</p>
+<img alt="QRIS" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/QR_code_for_mobile_English_Wikipedia.svg/240px-QR_code_for_mobile_English_Wikipedia.svg.png" style="width:230px; border-radius:12px;"/>
+</div>
+</section>
+<section aria-labelledby="tabWithdraw" class="transaction-panel" id="sectionWithdraw" role="tabpanel">
+<div class="withdraw-progress-title">PROGRESS TURNOVER</div>
+<div class="withdraw-progress-card">
+<div class="withdraw-progress-track"><div class="withdraw-progress-fill"></div></div>
+<div class="withdraw-progress-copy">
+<div>Turnover: 0 / 0</div>
+<div>Nominal yang bisa di Withdraw: Rp 5.000.000</div>
+</div>
+</div>
+<div class="withdraw-divider"></div>
+<form id="withdrawForm">
+<label for="withdrawAmount">Jumlah Penarikan</label>
+<input id="withdrawAmount" max="50000000" min="25000" placeholder="Jumlah Penarikan" required="" type="number"/>
+<label for="withdrawPassword">Kata Sandi</label>
+<div class="withdraw-password-wrap">
+<span aria-hidden="true" class="password-lock">▣</span>
+<input id="withdrawPassword" placeholder="Masukkan kata sandi" required="" type="password"/>
+<button aria-label="Tampilkan kata sandi" aria-pressed="false" id="toggleWithdrawPassword" type="button">◉</button>
+</div>
+<button class="btn-submit" type="submit">TARIK DANA</button>
+</form>
+<button class="withdraw-status-link" id="withdrawStatusLink" type="button">Cek Status Transaksi</button>
+</section>
+<section aria-labelledby="tabStatus" class="transaction-panel" id="sectionStatus" role="tabpanel" style="max-width:600px; margin:auto; user-select:none;">
+<h3>Status Transaksi Terakhir</h3>
+<label for="transactionFilter">Filter Jenis Transaksi:</label>
+<select id="transactionFilter" style="width:100%; padding:8px; margin-top:6px; border-radius:5px; border:none; background:#2a2a2a; color:#fff;">
+<option value="all">Semua</option>
+<option value="deposit">Deposit</option>
+<option value="withdraw">Withdraw</option>
+</select>
+<div class="table-wrap"><table class="transaction-table">
+<thead><tr><th>Tanggal</th><th>Jenis</th><th>Nominal</th><th>Status</th></tr></thead>
+<tbody id="transactionList"><tr><td class="empty-row" colspan="4">Memuat transaksi...</td></tr></tbody>
+</table></div>
+</section>
+</section>
+<footer>
+<p>WUKONG303</p>
+<p><a href="index.html">Kebijakan Privasi</a> | <a href="index.html">Syarat &amp; Ketentuan</a> | <a href="index.html">Bantuan</a></p>
+<p>© 2026 WUKONG303</p>
+</footer>
+<div id="live-chat" role="button" tabindex="0">☏  Live Chat</div><nav aria-label="Navigasi utama member WUKONG303" class="bottom-nav">
+<a aria-label="Beranda" class="active" href="#page-home"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.7a.5.5 0 0 1-.5.5h-6v-6.2h-5V21h-6a.5.5 0 0 1-.5-.5z"></path></svg><span>Beranda</span></a>
+<a aria-label="Game" href="#page-game"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7.2 8h9.6a4 4 0 0 1 3.8 2.8l1.1 4a2.5 2.5 0 0 1-4.1 2.5l-2.1-1.8H8.5l-2.1 1.8a2.5 2.5 0 0 1-4.1-2.5l1.1-4A4 4 0 0 1 7.2 8Z"></path><path d="M7 10.5v4M5 12.5h4M16.5 11.5h.01M18.5 14h.01"></path></svg><span>Game</span></a>
+<a aria-label="Bonus" href="#page-bonus"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 10h18v11H3zM2 6h20v4H2zM12 6v15M12 6H7.5a2.5 2.5 0 1 1 2.2-3.7C11 4 12 6 12 6Zm0 0h4.5a2.5 2.5 0 1 0-2.2-3.7C13 4 12 6 12 6Z"></path></svg><span>Bonus</span></a>
+<a aria-label="Promosi" href="#page-promosi"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 10v4h3l11 5V5L6 10H3Zm3 4 2 6h3l-2.2-5.1M20 9l2-2m-2 10 2 2"></path></svg><span>Promosi</span></a>
+<a aria-label="Akun" href="login.html"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="7" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><span>Akun</span></a>
+</nav><div class="menu-overlay" id="menuOverlay"></div><div class="right-sidebar" id="rightSidebar">
+<div class="sidebar-header">
+<img alt="WUKONG303" src="assets/images/logo.png"/>
+<button id="closeSidebar">×</button>
+</div>
+<div class="sidebar-welcome">
+<h3>Selamat Datang</h3>
+<p>Silakan Login atau Daftar</p>
+<div class="sidebar-auth">
+<a href="login.html">LOGIN</a>
+<a href="Daftar.html">DAFTAR</a>
+</div>
+</div>
+<nav class="sidebar-menu">
+<a href="#page-home">
+<span>⌂</span> Beranda
+        </a>
+<a href="#page-game">
+<span>🎮</span> Games
+        </a>
+<a href="#page-promosi">
+<span>🎁</span> Promosi
+        </a>
+<a href="#download">
+<span>⬇</span> Download
+        </a>
+<a href="#livechat">
+<span>☎</span> Hubungi Kami
+        </a>
+</nav>
+</div><script>
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const rightSidebar = document.getElementById('rightSidebar');
+const menuOverlay = document.getElementById('menuOverlay');
+const closeSidebar = document.getElementById('closeSidebar');
+
+function setMenu(open) {
+  if (!rightSidebar || !menuOverlay || !hamburgerBtn) return;
+  rightSidebar.classList.toggle('active', open);
+  menuOverlay.classList.toggle('active', open);
+  document.body.classList.toggle('menu-open', open);
+  rightSidebar.setAttribute('aria-hidden', String(!open));
+  hamburgerBtn.setAttribute('aria-expanded', String(open));
+}
+if (hamburgerBtn) {
+  hamburgerBtn.addEventListener('click', () => {
+    setMenu(!rightSidebar.classList.contains('active'));
+  });
+}
+if (closeSidebar) closeSidebar.addEventListener('click', () => setMenu(false));
+if (menuOverlay) menuOverlay.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') setMenu(false);
+});
+
+// Toggle saldo member tanpa mengubah nilai saldo asli.
+const balance = document.getElementById('balanceAmount');
+const toggleBalance = document.getElementById('toggleBalance');
+let balanceVisible = true;
+if (balance && toggleBalance) {
+  const originalBalance = balance.textContent.trim();
+  toggleBalance.addEventListener('click', () => {
+    balanceVisible = !balanceVisible;
+    balance.textContent = balanceVisible ? originalBalance : '••••••••••';
+    toggleBalance.setAttribute('aria-pressed', String(!balanceVisible));
+    toggleBalance.setAttribute('aria-label', balanceVisible ? 'Sembunyikan saldo' : 'Tampilkan saldo');
+  });
+}
+</script><script>
+// Otomatis bergerak perlahan, tetapi pengguna tetap bisa menggeser manual.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.track-window').forEach((area) => {
+  let paused = reduceMotion, dragging = false, startX = 0, startScroll = 0;
+  let resumeTimer = null, lastTime = 0;
+  const track = area.querySelector('.track');
+  const halfWidth = () => {
+    if (!track) return 0;
+    if (area.id === 'providerSlider') {
+      const copy = track.querySelector('.provider-copy');
+      return copy ? copy.getBoundingClientRect().left - track.getBoundingClientRect().left : track.scrollWidth / 2;
+    }
+    return track.scrollWidth / 2;
+  };
+  const pauseTemporarily = () => {
+    paused = true;
+    clearTimeout(resumeTimer);
+    resumeTimer = setTimeout(() => { if (!dragging) paused = false; }, 1600);
+  };
+  area.addEventListener('pointerdown', (event) => {
+    pauseTemporarily();
+    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    dragging = true;
+    startX = event.clientX;
+    startScroll = area.scrollLeft;
+    area.setPointerCapture(event.pointerId);
+  });
+  area.addEventListener('pointermove', (event) => {
+    if (!dragging) return;
+    area.scrollLeft = startScroll - (event.clientX - startX);
+  });
+  const stop = () => {
+    if (!dragging) return;
+    dragging = false;
+    pauseTemporarily();
+  };
+  area.addEventListener('pointerup', stop);
+  area.addEventListener('pointercancel', stop);
+  area.addEventListener('lostpointercapture', stop);
+  area.addEventListener('wheel', pauseTemporarily, {passive:true});
+  area.addEventListener('touchstart', pauseTemporarily, {passive:true});
+  area.addEventListener('touchend', pauseTemporarily, {passive:true});
+  /** @param {number} time */
+  function animate(time) {
+    if (!lastTime) lastTime = time;
+    const delta = Math.min(time - lastTime, 40);
+    lastTime = time;
+    if (!paused && !dragging && halfWidth() > 0) {
+      area.scrollLeft += delta * 0.018; // kecepatan pelan
+      if (area.scrollLeft >= halfWidth()) area.scrollLeft -= halfWidth();
+    }
+    requestAnimationFrame(animate);
+  }
+  if (!reduceMotion) requestAnimationFrame(animate);
+});
+</script><script>
+(() => {
+  const banner = document.getElementById('promoBanner');
+  if (!banner) return;
+  const slides = [...banner.querySelectorAll('.banner-image')];
+  const dots = [...banner.querySelectorAll('.banner-dot')];
+  if (slides.length < 2) return;
+  let current = 0, timer = null, startX = 0, startY = 0, touching = false;
+  /** @param {number} index */
+  const show = (index) => {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((img, i) => img.classList.toggle('is-active', i === current));
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+  };
+  const restart = () => {
+    clearInterval(timer);
+    timer = setInterval(() => show(current + 1), 5000);
+  };
+  banner.querySelector('.prev').addEventListener('click', () => { show(current - 1); restart(); });
+  banner.querySelector('.next').addEventListener('click', () => { show(current + 1); restart(); });
+  dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); restart(); }));
+  banner.addEventListener('touchstart', e => { const t=e.touches[0]; startX=t.clientX; startY=t.clientY; touching=true; }, {passive:true});
+  banner.addEventListener('touchend', e => {
+    if (!touching) return; touching=false;
+    const t=e.changedTouches[0], dx=t.clientX-startX, dy=t.clientY-startY;
+    if (Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)) { show(current + (dx<0 ? 1 : -1)); restart(); }
+  }, {passive:true});
+  let pointerStart = null;
+  banner.addEventListener('pointerdown', e => { if (e.pointerType==='mouse') pointerStart=e.clientX; });
+  banner.addEventListener('pointerup', e => {
+    if (pointerStart===null) return;
+    const dx=e.clientX-pointerStart; pointerStart=null;
+    if (Math.abs(dx)>45) { show(current + (dx<0 ? 1 : -1)); restart(); }
+  });
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) restart();
+})();
+</script><script defer="" src="assets/js/file.js"></script><script>
+// Navigasi satu-file: Beranda, Provider Game, Bonus, dan Promosi.
+(() => {
+  const pageIds = ['page-home', 'page-game', 'page-bonus', 'page-promosi', 'page-transaksi'];
+  const pageLinks = [...document.querySelectorAll('.bottom-nav a[href^="#page-"]')];
+
+  /** @param {string} pageId */
+function activatePage(pageId) {
+    const targetId = pageIds.includes(pageId) ? pageId : 'page-home';
+    document.querySelectorAll('.page-view').forEach(page => {
+      page.classList.toggle('is-active', page.id === targetId);
+    });
+    pageLinks.forEach(link => {
+      const isActive = link.getAttribute('href') === `#${targetId}`;
+      link.classList.toggle('active', isActive);
+      if (isActive) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#page-"]');
+    if (!link) return;
+    const pageId = link.getAttribute('href').slice(1);
+    if (!pageIds.includes(pageId)) return;
+    event.preventDefault();
+    if (window.location.hash !== `#${pageId}`) {
+      history.pushState({ integratedPage: pageId }, '', `#${pageId}`);
+    }
+    activatePage(pageId);
+    if (pageId === 'page-transaksi') {
+      const tab = link.dataset.transactionTab || 'deposit';
+      wukongSwitchTransaction(tab);
+    }
+    if (link.closest('#rightSidebar')) setMenu(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  window.addEventListener('popstate', () => {
+    activatePage(window.location.hash.slice(1));
+  });
+
+
+// Tab transaksi: deposit, withdraw, dan riwayat.
+/**
+ * @param {'deposit'|'withdraw'|'status'} name
+ * @param {'deposit'|'withdraw'|'status'} [filterType]
+ */
+window.wukongSwitchTransaction =
+function wukongSwitchTransaction(name, filterType) {
+    const ids = {deposit:'sectionDeposit', withdraw:'sectionWithdraw', status:'sectionStatus'};
+    const selected = ids[name] ? name : 'deposit';
+  // Otomatis memilih jenis transaksi
+// ketika membuka riwayat transaksi.
+if (selected === 'status' && filterType) {
+    const statusPanel =
+        document.getElementById('sectionStatus');
+
+    const statusFilter =
+        statusPanel?.querySelector('select');
+
+    if (statusFilter) {
+        statusFilter.value = filterType;
+
+        statusFilter.dispatchEvent(
+            new Event('change', { bubbles: true })
+        );
+    }
+  }
+    const transactionPage = document.getElementById('page-transaksi');
+    if (transactionPage) transactionPage.classList.toggle('withdraw-mode', selected === 'withdraw');
+    Object.entries(ids).forEach(([key,id]) => {
+      const panel = document.getElementById(id);
+      const tab = document.getElementById('tab' + key.charAt(0).toUpperCase() + key.slice(1));
+      if (panel) panel.classList.toggle('active', key === selected);
+      if (tab) {
+        tab.classList.toggle('active', key === selected);
+        tab.setAttribute('aria-selected', String(key === selected));
+      }
+    });
+    if (selected === 'status' && typeof window.wukongFilterTransactions === 'function') window.wukongFilterTransactions();
+  };
+
+  // Form demo dari file sumber tetap berupa simulasi; tidak memproses pembayaran sungguhan.
+  (() => {
+    const root = document.getElementById('page-transaksi');
+    if (!root) return;
+    const depositForm = root.querySelector('#depositForm');
+    const withdrawForm = root.querySelector('#withdrawForm');
+    const amountInput = root.querySelector('#depositAmount');
+    const qris = root.querySelector('#qrisContainer');
+    const bankSection = root.querySelector('#depositBankSection');
+    const methodRadios = root.querySelectorAll('input[name="depositMethod"]');
+    const passwordToggle = root.querySelector('#toggleWithdrawPassword');
+    const passwordInput = root.querySelector('#withdrawPassword');
+    const statusShortcut = root.querySelector('#withdrawStatusLink');
+
+    if (passwordToggle && passwordInput) {
+      passwordToggle.addEventListener('click', () => {
+        const show = passwordInput.type === 'password';
+        passwordInput.type = show ? 'text' : 'password';
+        passwordToggle.setAttribute('aria-pressed', String(show));
+        passwordToggle.setAttribute('aria-label', show ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+        passwordToggle.textContent = show ? '◎' : '◉';
+      });
+    }
+    if (statusShortcut) {
+      statusShortcut.addEventListener('click', () => window.wukongSwitchTransaction('status'));
+    }
+
+    function updateDepositMethod() {
+      const checked = root.querySelector('input[name="depositMethod"]:checked');
+      const automatic = !checked || checked.value === 'otomatis';
+      if (qris) qris.style.display = automatic ? 'block' : 'none';
+      if (bankSection) bankSection.style.display = automatic ? 'block' : 'none';
+    }
+    methodRadios.forEach(el => el.addEventListener('change', updateDepositMethod));
+    updateDepositMethod();
+
+    root.querySelectorAll('.preset-amount').forEach(el => {
+      el.addEventListener('click', () => {
+        if (amountInput) amountInput.value = el.textContent.replace(/\./g, '').trim();
+      });
+    });
+
+    if (depositForm) depositForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const amount = Number(amountInput && amountInput.value);
+      if (!Number.isFinite(amount) || amount < 25000 || amount > 50000000) {
+        alert('Nominal deposit harus antara 25.000 sampai 50.000.000');
+        return;
+      }
+      alert('Form deposit contoh berhasil divalidasi. Pembayaran belum diproses karena ini masih simulasi.');
+    });
+
+    if (withdrawForm) withdrawForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const amount = Number(root.querySelector('#withdrawAmount').value);
+      const password = root.querySelector('#withdrawPassword').value;
+      if (!Number.isFinite(amount) || amount < 25000 || amount > 50000000) {
+        alert('Jumlah penarikan harus antara 25.000 sampai 50.000.000');
+        return;
+      }
+      if (!password) {
+        alert('Kata sandi wajib diisi.');
+        return;
+      }
+      alert('Form withdraw contoh berhasil divalidasi. Penarikan belum diproses karena ini masih simulasi.');
+    });
+
+    const transactions = [
+      {date:'2026-11-15',type:'deposit',amount:500000,status:'Berhasil'},
+      {date:'2026-11-14',type:'withdraw',amount:200000,status:'Pending'},
+      {date:'2026-11-13',type:'deposit',amount:1000000,status:'Berhasil'},
+      {date:'2026-11-10',type:'withdraw',amount:500000,status:'Gagal'}
+    ];
+    const list = root.querySelector('#transactionList');
+    const filter = root.querySelector('#transactionFilter');
+    window.wukongFilterTransactions = function() {
+      if (!list || !filter) return;
+      list.replaceChildren();
+      const rows = transactions.filter(item => filter.value === 'all' || item.type === filter.value);
+      if (!rows.length) {
+        const tr = document.createElement('tr');
+        tr.innerHTML = '<td colspan="4" class="empty-row">Tidak ada transaksi.</td>';
+        list.appendChild(tr);
+        return;
+      }
+      rows.forEach(item => {
+        const tr = document.createElement('tr');
+        const statusClass = item.status === 'Pending' ? 'pending' : (item.status === 'Gagal' ? 'failed' : '');
+        const cells = [item.date, item.type === 'deposit' ? 'Deposit' : 'Withdraw', 'Rp ' + item.amount.toLocaleString('id-ID')];
+        cells.forEach(value => { const td = document.createElement('td'); td.textContent = value; tr.appendChild(td); });
+        const td = document.createElement('td');
+        const pill = document.createElement('span');
+        pill.className = 'status-pill ' + statusClass;
+        pill.textContent = item.status;
+        td.appendChild(pill); tr.appendChild(td); list.appendChild(tr);
+      });
+    };
+    if (filter) filter.addEventListener('change', window.wukongFilterTransactions);
+    window.wukongFilterTransactions();
+  })();
+
+  activatePage(window.location.hash.slice(1));
+  if (window.location.hash === '#page-transaksi') window.wukongSwitchTransaction('deposit');
+  })();
+</script></body>
+</html>
