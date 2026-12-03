@@ -1,479 +1,135 @@
 <!DOCTYPE html>
-
 <html lang="id">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Daftar Akun - WUKONG303</title>
-<style>
-:root{--bg:#061b12;--panel:#0b2b1d;--panel-2:#103b28;--green:#087b43;--green-light:#2e8055;--gold:#d9bd58;--white:#f5f7f5;--muted:#b9c9bf}
-*{box-sizing:border-box;margin:0;padding:0}html{min-height:100%}
-body{min-height:100vh;padding-bottom:82px;font-family:Arial,Helvetica,sans-serif;color:var(--white);background:radial-gradient(ellipse at top,#10452d 0,var(--bg) 48%,#04140d 100%)}
-.site-header{height:76px;width:100%;position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,3vw,34px);background:#092719;border-bottom:1px solid #286342;box-shadow:0 3px 14px #0008}
-.brand{display:flex;align-items:center;min-width:0}.brand img{display:block;width:auto;height:48px;max-width:min(68vw,260px);object-fit:contain}
-.brand-fallback{color:#f4e5a2;font-size:22px;font-weight:800;letter-spacing:.5px;text-shadow:0 2px 5px #000}
-.menu-toggle{width:38px;height:34px;display:flex;flex-direction:column;justify-content:space-between;padding:3px 1px;border:0;background:transparent;cursor:pointer}
-.menu-toggle span{height:4px;width:100%;border-radius:5px;background:#fff}
-.promo-ticker{height:38px;overflow:hidden;display:flex;align-items:center;background:#10432b;border-bottom:1px solid #36734d}
-.promo-ticker span{display:inline-block;padding-left:100%;white-space:nowrap;color:#f4e5a2;font-size:14px;font-weight:700;animation:ticker 25s linear infinite}
-@keyframes ticker{to{transform:translateX(-100%)}}
-.drawer-backdrop{position:fixed;inset:0;z-index:39;background:#0009;opacity:0;visibility:hidden;transition:.2s}
-.side-drawer{position:fixed;z-index:40;top:0;right:0;width:min(82vw,320px);height:100dvh;padding:26px 20px;background:#092719;border-left:1px solid #347b53;transform:translateX(105%);transition:transform .25s ease;box-shadow:-8px 0 24px #0008}
-.side-drawer.open{transform:translateX(0)}.drawer-backdrop.open{opacity:1;visibility:visible}
-.drawer-title{margin:8px 0 24px;color:#e5cc70;font-size:20px;font-weight:800}
-.side-drawer a{display:block;padding:14px 8px;border-bottom:1px solid #28563c;color:#f4f7f4;text-decoration:none;font-weight:700}
-.page-wrap{width:min(100% - 28px,1120px);margin:0 auto;padding:30px 0 44px;display:flex;justify-content:center;align-items:flex-start}
-.form-container{width:min(100%,520px);padding:28px clamp(20px,5vw,34px);border:1px solid #347b53;border-radius:18px;background:linear-gradient(145deg,#103b28,#071d14 72%);box-shadow:0 8px 26px #0008,0 0 14px #1b6b4140}
-h2{margin-bottom:22px;text-align:center;color:#f0d77b;font-size:clamp(22px,4vw,27px)}
-label{display:block;margin:15px 0 7px;color:#edf4ef;font-weight:700;font-size:14px}
-input[type=text],input[type=password],input[type=email],input[type=tel],select{display:block;width:100%;min-height:46px;padding:11px 14px;border:1px solid #4c8966;border-radius:9px;outline:none;background:#071b12;color:#fff;font-size:15px}
-input::placeholder{color:#9caf9f}select{color-scheme:dark}
-input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d9bd5830}
-.checkbox-label{display:flex;align-items:center;gap:9px;margin-top:18px;color:#edf4ef;font-size:13px;cursor:pointer}
-.checkbox-label input{flex:0 0 auto}.checkbox-label a{color:#e5cc70}
-.field-hint{margin-top:6px;color:var(--muted);font-size:12px;line-height:1.5}
-.error{min-height:15px;margin-top:5px;color:#ff8e82;font-size:13px}
-.submit-btn{width:100%;min-height:50px;margin-top:20px;border:1px solid #e3c85f;border-radius:28px;color:#fff;background:linear-gradient(#159653,#076333);box-shadow:0 3px 12px #0006,inset 0 1px 0 #ffffff35;font-size:17px;font-weight:800;cursor:pointer}
-.submit-btn:hover{filter:brightness(1.1)}
-.form-footer{margin-top:19px;text-align:center;color:var(--muted);font-size:14px}.form-footer a{color:#e5cc70;font-weight:700;text-decoration:none}
-.bottom-nav{position:fixed;z-index:25;left:0;right:0;bottom:0;min-height:68px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:#171b18;border-top:1px solid #344239;box-shadow:0 -4px 16px #0006}
-.bottom-nav a{min-height:66px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;color:#aeb7b1;text-decoration:none;font-size:13px;font-weight:700}
-.bottom-nav a.active{color:#e1c45e}.bottom-nav svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-@media(min-width:760px){.site-header{height:86px}.brand img{height:56px}.page-wrap{min-height:calc(100vh - 192px);padding:38px 0 70px}.form-container{padding:34px 42px}.bottom-nav{left:50%;right:auto;bottom:18px;width:min(620px,calc(100% - 36px));transform:translateX(-50%);border:1px solid #344239;border-radius:14px}body{padding-bottom:100px}}
-@media(max-width:360px){.site-header{height:68px}.brand img{height:40px}.page-wrap{padding-top:22px}.form-container{padding:24px 18px}}
-
-/* Header disamakan dengan halaman index WUKONG303 */
-.top-header {
-  height:clamp(66px,8vw,88px);
-  min-height:66px;
-  position:relative;
-  z-index:30;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:5px clamp(10px,2.2vw,24px);
-  gap:10px;
-  background-image:linear-gradient(90deg,rgba(0,18,8,.82),rgba(0,24,10,.58)),url("assets/images/header-bg.jpg");
-  background-size:cover;
-  background-position:top center;
-  background-repeat:no-repeat;
-  border-bottom:1px solid #4c9a5b;
-  box-shadow:0 3px 14px #000b;
-}
-.brand-logo {
-  display:block;
-  width:clamp(150px,23vw,245px);
-  max-height:70px;
-  height:100%;
-  object-fit:contain;
-  object-position:left center;
-  filter:drop-shadow(0 2px 4px #000);
-}
-.header-actions { margin-left:auto; display:flex; align-items:center; justify-content:flex-end; }
-.hamburger {
-  display:flex;
-  width:30px;
-  height:25px;
-  flex-direction:column;
-  justify-content:space-around;
-  background:none;
-  border:0;
-  cursor:pointer;
-  flex:none;
-}
-.hamburger span { height:3px; width:100%; background:#fff; border-radius:4px; }
-.promo-ticker {
-  height:34px;
-  background:#063a20;
-  border-block:1px solid #267542;
-  overflow:hidden;
-  display:flex;
-  align-items:center;
-}
-.promo-text {
-  white-space:nowrap;
-  padding-left:100%;
-  font-size:14px;
-  font-weight:800;
-  color:#ffe58a;
-  animation:ticker 24s linear infinite;
-}
-@keyframes ticker { to { transform:translateX(-100%); } }
-@media(max-width:430px) {
-  .top-header { height:66px; min-height:66px; padding:4px 10px; }
-  .brand-logo { width:min(48vw,175px); max-height:58px; }
-  .hamburger { width:27px; height:23px; }
-}
-
-
-/* Navigasi bawah mengambang: lima menu sesuai referensi */
-body { padding-bottom:112px !important; }
-.bottom-nav {
-  position:fixed !important;
-  z-index:60 !important;
-  left:14px !important;
-  right:14px !important;
-  bottom:calc(10px + env(safe-area-inset-bottom)) !important;
-  width:auto !important;
-  min-height:78px !important;
-  display:grid !important;
-  grid-template-columns:repeat(5,minmax(0,1fr)) !important;
-  align-items:center !important;
-  padding:5px 7px !important;
-  overflow:hidden;
-  background:linear-gradient(110deg,rgba(3,31,19,.97),rgba(4,24,15,.98)) !important;
-  border:1px solid rgba(218,184,75,.75) !important;
-  border-radius:22px !important;
-  box-shadow:0 0 0 1px rgba(28,111,67,.45),0 -3px 18px rgba(0,0,0,.45),0 0 18px rgba(18,131,76,.22) !important;
-}
-.bottom-nav a {
-  min-width:0 !important;
-  min-height:66px !important;
-  display:flex !important;
-  flex-direction:column !important;
-  justify-content:center !important;
-  align-items:center !important;
-  gap:4px !important;
-  padding:5px 2px !important;
-  color:#d9c77e !important;
-  text-decoration:none !important;
-  font-size:12px !important;
-  line-height:1.15 !important;
-  font-weight:700 !important;
-  border-radius:15px !important;
-  white-space:nowrap;
-  -webkit-tap-highlight-color:transparent;
-}
-.bottom-nav a svg {
-  display:block !important;
-  width:27px !important;
-  height:27px !important;
-  fill:none !important;
-  stroke:currentColor !important;
-  stroke-width:1.8 !important;
-  stroke-linecap:round !important;
-  stroke-linejoin:round !important;
-  filter:drop-shadow(0 0 4px rgba(238,195,75,.48));
-}
-.bottom-nav a span { display:block !important; }
-.bottom-nav a.active {
-  color:#ffe58a !important;
-  background:linear-gradient(145deg,rgba(24,111,64,.96),rgba(8,65,39,.96)) !important;
-  box-shadow:inset 0 0 0 1px rgba(106,191,123,.4),0 0 13px rgba(38,166,91,.42) !important;
-}
-@media(min-width:760px) {
-  .bottom-nav {
-    left:50% !important;
-    right:auto !important;
-    width:min(660px,calc(100% - 36px)) !important;
-    transform:translateX(-50%) !important;
-    bottom:18px !important;
-  }
-}
-@media(max-width:360px) {
-  .bottom-nav { left:8px !important; right:8px !important; min-height:72px !important; padding:4px !important; }
-  .bottom-nav a { font-size:10px !important; gap:3px !important; }
-  .bottom-nav a svg { width:24px !important; height:24px !important; }
-}
-
-
-/* Navigasi bawah di halaman autentikasi dihapus */
-body{padding-bottom:0!important}
-.bottom-nav{display:none!important}
-</style>
-<link href="assets/css/style.css" rel="stylesheet"/>
-
-<style id="wukong-auth-header-fix">
-/* Header dan logo login/daftar disamakan dengan beranda */
-.top-header {
-  height:66px !important;
-  min-height:66px !important;
-  position:sticky !important;
-  top:0 !important;
-  z-index:30 !important;
-  display:flex !important;
-  align-items:center !important;
-  justify-content:space-between !important;
-  gap:10px !important;
-  padding:4px 10px !important;
-  background-image:
-    linear-gradient(90deg,rgba(0,18,8,.82),rgba(0,24,10,.58)),
-    url("assets/images/header-bg.jpg") !important;
-  background-size:cover !important;
-  background-position:center !important;
-  background-repeat:no-repeat !important;
-  border-bottom:1px solid #4c9a5b !important;
-  box-shadow:0 3px 14px #000b !important;
-}
-.top-header > a {
-  display:flex !important;
-  align-items:center !important;
-  min-width:0 !important;
-  height:100% !important;
-}
-.top-header .brand-logo {
-  display:block !important;
-  width:min(48vw,175px) !important;
-  height:58px !important;
-  max-height:58px !important;
-  object-fit:contain !important;
-  object-position:left center !important;
-  filter:drop-shadow(0 2px 4px #000) !important;
-}
-.top-header .header-actions {
-  margin-left:auto !important;
-  display:flex !important;
-  align-items:center !important;
-  justify-content:flex-end !important;
-}
-.top-header .hamburger {
-  display:flex !important;
-  width:27px !important;
-  height:23px !important;
-  flex-direction:column !important;
-  justify-content:space-around !important;
-  padding:0 !important;
-  background:transparent !important;
-  border:0 !important;
-}
-.top-header .hamburger span {
-  display:block !important;
-  width:100% !important;
-  height:3px !important;
-  border-radius:4px !important;
-  background:#f3d36e !important;
-  box-shadow:0 0 5px #d9a92c !important;
-}
-@media(min-width:700px) {
-  .top-header {height:76px !important;min-height:76px !important;padding:5px 22px !important}
-  .top-header .brand-logo {width:220px !important;height:66px !important;max-height:66px !important}
-  .top-header .hamburger {width:32px !important;height:27px !important}
-}
-
-/* Samakan ukuran dan posisi logo autentikasi dengan index.html */
-.top-header > a {
-  display:flex !important;
-  align-items:center !important;
-  flex:0 0 clamp(150px,23vw,245px) !important;
-  width:clamp(150px,23vw,245px) !important;
-  height:100% !important;
-  min-width:0 !important;
-}
-.top-header .brand-logo {
-  display:block !important;
-  width:100% !important;
-  height:100% !important;
-  max-height:70px !important;
-  object-fit:contain !important;
-  object-position:left center !important;
-  margin:0 !important;
-}
-@media(max-width:430px) {
-  .top-header > a {
-    flex-basis:clamp(150px,23vw,245px) !important;
-    width:clamp(150px,23vw,245px) !important;
-  }
-  .top-header .brand-logo {
-    width:100% !important;
-    height:100% !important;
-    max-height:70px !important;
-  }
-}
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061b12">
+  <title>Daftar Akun - WUKONG303</title>
+  <style>
+    :root{color-scheme:dark;--bg:#06170f;--panel:#092719;--edge:#347b53;--gold:#e5cc70;--text:#f5f7f5;--muted:#b9c9bf;--field:#071b12}
+    *{box-sizing:border-box}html{min-height:100%;font-family:Arial,Helvetica,sans-serif}body{min-height:100vh;margin:0;color:var(--text);background:linear-gradient(#00170dcc,#00170dcc),url("assets/images/background.jpg") center/cover fixed no-repeat}
+    .top-header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:6px clamp(14px,4vw,32px);background:linear-gradient(90deg,#03190fdd,#0c3a22dd),url("assets/images/header-bg.jpg") center/cover;border-bottom:1px solid #4c9a5b;position:sticky;top:0;z-index:5}
+    .top-header img{width:min(48vw,210px);height:60px;object-fit:contain;object-position:left center}.top-header a{display:flex;align-items:center}
+    .menu-button{border:0;background:transparent;color:var(--gold);font-size:30px;cursor:pointer}
+    .ticker{overflow:hidden;white-space:nowrap;padding:9px 0;background:#10432b;border-block:1px solid #286c42;color:#ffe58a;font-weight:700}.ticker span{display:inline-block;padding-left:100%;animation:scroll 24s linear infinite}@keyframes scroll{to{transform:translateX(-100%)}}
+    main{width:min(100% - 24px,620px);margin:28px auto 44px}.form-card{padding:clamp(20px,5vw,36px);border:1px solid var(--edge);border-radius:20px;background:linear-gradient(145deg,#103b28f5,#061b12f7);box-shadow:0 10px 32px #0009}
+    h1{margin:0 0 24px;text-align:center;color:#f0d77b;font-size:clamp(23px,5vw,30px)}.demo-note{margin:0 0 20px;padding:12px;border:1px solid #98752e;border-radius:10px;background:#30280c;color:#ffe8a0;font-size:14px;line-height:1.5}
+    label{display:block;margin:17px 0 7px;font-weight:700}input,select{width:100%;min-height:50px;padding:12px 14px;border:1px solid #4c8966;border-radius:10px;background:var(--field);color:#fff;font:inherit}input::placeholder{color:#9caf9f}input:focus,select:focus{outline:2px solid #d9bd5880;border-color:var(--gold)}
+    .field-row{display:flex;gap:10px}.field-row>*{min-width:0}.prefix{flex:0 0 105px}.phone{flex:1}.password-wrap{display:flex;gap:8px}.password-wrap input{flex:1}.show-password{padding:0 12px;border:1px solid #4c8966;border-radius:10px;background:#103b28;color:#fff;cursor:pointer}
+    .hint,.error{font-size:13px;line-height:1.45}.hint{margin:7px 0;color:var(--muted)}.error{min-height:16px;margin-top:5px;color:#ff9b90}.captcha-row{display:grid;grid-template-columns:1fr auto 48px;gap:9px;align-items:center}.captcha-code{min-width:92px;padding:13px 15px;border-radius:9px;background:#f5f5f5;color:#111;font:bold 22px/1.1 monospace;text-align:center;letter-spacing:4px}.refresh{width:48px;height:48px;border:1px solid #d9bd58;border-radius:50%;background:#30280c;color:#ffe58a;font-size:23px;cursor:pointer}.agree{display:flex;align-items:flex-start;gap:10px;margin-top:18px;font-size:14px;line-height:1.5}.agree input{width:19px;min-height:19px;margin:2px 0;flex:0 0 auto}.agree a,.form-footer a{color:var(--gold)}
+    .submit{width:100%;min-height:54px;margin-top:22px;border:1px solid #e3c85f;border-radius:30px;background:linear-gradient(#159653,#076333);color:#fff;font-size:18px;font-weight:800;cursor:pointer}.submit:disabled{opacity:.7}.form-footer{text-align:center;margin-top:20px;color:var(--muted)}#formMessage{margin-top:14px;padding:10px;border-radius:8px;line-height:1.5}#formMessage:empty{display:none}
+    @media(max-width:420px){.top-header{height:66px}.field-row{gap:7px}.prefix{flex-basis:88px}.captcha-row{grid-template-columns:minmax(0,1fr) auto 44px}.captcha-code{min-width:76px;padding:13px 8px;letter-spacing:3px}.refresh{width:44px;height:44px}}
+    @media(prefers-reduced-motion:reduce){.ticker span{animation:none}}
+  </style>
 </head>
 <body>
-<header class="top-header">
-<a aria-label="WUKONG303 Beranda" href="index.html">
-<img alt="WUKONG303" class="brand-logo" src="assets/images/logo.png"/>
-</a>
-<div class="header-actions">
-<button aria-expanded="false" aria-label="Buka menu" class="hamburger" id="menuToggle" type="button">
-<span></span><span></span><span></span>
-</button>
-</div>
-</header>
-<div aria-label="Informasi berjalan" class="promo-ticker"><div class="promo-text">Selamat datang di WUKONG303 - Pastikan data pendaftaran Anda benar - Jaga kerahasiaan password dan data akun Anda</div></div>
-<div class="drawer-backdrop" id="drawerBackdrop"></div>
-<nav aria-label="Menu utama" class="side-drawer" id="sideDrawer">
-<div class="drawer-title">Menu WUKONG303</div>
-<a href="index.html">Beranda</a><a href="index.html">Game</a><a href="index.html">Akun</a><a href="index.html">Promo</a><a href="login.html">Login</a>
-</nav>
-<main class="page-wrap">
-<div class="form-container">
-<h2>Daftar Akun Baru</h2>
-<form id="registerForm" novalidate="">
-<label for="username">Username *</label>
-<input id="username" name="username" placeholder="4-12 karakter, tanpa spasi" type="text"/>
-<div class="error" id="usernameError"></div>
-<label for="password">Password *</label>
-<input id="password" name="password" placeholder="Min 8 karakter, huruf &amp; angka" type="password"/>
-<div class="error" id="passwordError"></div>
-<label for="confirmPassword">Konfirmasi Password *</label>
-<input id="confirmPassword" name="confirmPassword" type="password"/>
-<div class="error" id="confirmPasswordError"></div>
-<label for="email">Email (opsional)</label>
-<input id="email" name="email" placeholder="example@mail.com" type="email"/>
-<div class="error" id="emailError"></div>
-<label for="phone">No. Handphone / Telepon *</label>
-<input id="phone" name="phone" placeholder="+62..." type="tel"/>
-<div class="error" id="phoneError"></div>
-<label for="fullname">Nama Lengkap *</label>
-<input id="fullname" name="fullname" placeholder="Nama sesuai KTP" type="text"/>
-<div class="error" id="fullnameError"></div>
-<label for="bank">Pilih Bank / Ewallet *</label>
-<select id="bank" name="bank">
-<option value="">-- Pilih Bank atau Ewallet --</option>
-<option value="BCA">BCA</option>
-<option value="Mandiri">Mandiri</option>
-<option value="BNI">BNI</option>
-<option value="BRI">BRI</option>
-<option value="OVO">OVO</option>
-<option value="Gopay">Gopay</option>
-<option value="DANA">DANA</option>
-<option value="LinkAja">LinkAja</option>
-</select>
-<div class="error" id="bankError"></div>
-<label for="accountNumber">Nomor Rekening</label>
-<input autocomplete="off" id="accountNumber" name="accountNumber" placeholder="Masukkan nomor rekening" type="text"/>
-<div class="error" id="accountNumberError"></div>
-<label for="ewalletId">ID E-Wallet</label>
-<input autocomplete="off" id="ewalletId" name="ewalletId" placeholder="Masukkan nomor/ID E-Wallet" type="text"/>
-<div class="error" id="ewalletIdError"></div>
-<p class="field-hint">Isi sesuai metode pembayaran yang dipilih. Cukup salah satu.</p>
-<label for="accountName">Nama Pemilik Rekening *</label>
-<input id="accountName" name="accountName" placeholder="Nama sesuai rekening" type="text"/>
-<div class="error" id="accountNameError"></div>
-<label for="validationCode">Kode Validasi *</label>
-<input id="validationCode" name="validationCode" placeholder="Masukkan kode validasi" type="text"/>
-<div class="error" id="validationCodeError"></div>
-<label class="checkbox-label">
-<input id="agree" name="agree" type="checkbox"/>
-      Saya setuju dengan <a href="index.html">Syarat &amp; Ketentuan</a>
-</label>
-<div class="error" id="agreeError"></div>
-<button class="submit-btn" type="submit">Daftar Sekarang</button>
-</form>
-<div class="form-footer">
-    Sudah punya akun? <a href="login.html">Login di sini</a>
-</div>
-</div>
-</main>
-<script>
-  document.getElementById('registerForm').addEventListener('submit', function(e){
-    e.preventDefault();
-    let valid = true;
-    // Reset errors
-    ['usernameError','passwordError','confirmPasswordError','emailError','phoneError','fullnameError','bankError','accountNumberError','ewalletIdError','accountNameError','validationCodeError','agreeError'].forEach(id => {
-      document.getElementById(id).textContent = '';
-    });
+  <header class="top-header">
+    <a href="index.html" aria-label="WUKONG303 Beranda"><img src="assets/images/logo.png" alt="WUKONG303"></a>
+    <button class="menu-button" type="button" aria-label="Kembali ke beranda" onclick="location.href='index.html'">☰</button>
+  </header>
+  <div class="ticker" aria-label="Informasi"><span>Selamat datang di WUKONG303 — Pastikan data yang Anda masukkan benar.</span></div>
+  <main>
+    <section class="form-card" aria-labelledby="registerTitle">
+      <h1 id="registerTitle">Registrasi Anggota</h1>
+      <p class="demo-note"><strong>Formulir demo:</strong> data hanya diperiksa di browser dan tidak dikirim atau disimpan. Jangan masukkan kata sandi, nomor telepon, atau informasi rekening asli.</p>
+      <form id="registerForm" novalidate>
+        <label for="username">Nama Pengguna *</label>
+        <input id="username" name="username" type="text" autocomplete="username" minlength="5" maxlength="16" placeholder="Antara 5 dan 16 karakter" required>
+        <div class="error" id="usernameError" aria-live="polite"></div>
 
-    const username = this.username.value.trim();
-    const password = this.password.value;
-    const confirmPassword = this.confirmPassword.value;
-    const email = this.email.value.trim();
-    const phone = this.phone.value.trim();
-    const fullname = this.fullname.value.trim();
-    const bank = this.bank.value;
-    const accountNumber = this.accountNumber.value.trim();
-    const ewalletId = this.ewalletId.value.trim();
-    const accountName = this.accountName.value.trim();
-    const validationCode = this.validationCode.value.trim();
-    const agree = this.agree.checked;
+        <label for="password">Kata Sandi *</label>
+        <div class="password-wrap"><input id="password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="16" placeholder="Antara 6 dan 16 karakter" required><button class="show-password" type="button" data-toggle-password="password">Perlihatkan</button></div>
+        <div class="error" id="passwordError" aria-live="polite"></div>
 
-    // Username validation
-    if(username.length < 4 || username.length > 12 || /\s/.test(username)) {
-      document.getElementById('usernameError').textContent = 'Username harus diisi dan 4-12 karakter tanpa spasi.';
-      valid = false;
-    }
+        <label for="confirmPassword">Konfirmasi Sandi *</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Ulangi kata sandi" required>
+        <div class="error" id="confirmPasswordError" aria-live="polite"></div>
 
-    // Password validation
-    const passPattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
-    if(!passPattern.test(password)) {
-      document.getElementById('passwordError').textContent = 'Password harus minimal 8 karakter dan mengandung huruf serta angka.';
-      valid = false;
-    }
+        <label for="fullname">Nama Lengkap *</label>
+        <input id="fullname" name="fullname" type="text" autocomplete="name" placeholder="Masukkan nama lengkap" required>
+        <div class="error" id="fullnameError" aria-live="polite"></div>
 
-    // Confirm password matchs?
-    if(password !== confirmPassword) {
-      document.getElementById('confirmPasswordError').textContent = 'Konfirmasi password tidak cocok.';
-      valid = false;
-    }
+        <label for="phone">Nomor Telepon *</label>
+        <div class="field-row"><select class="prefix" aria-label="Kode negara" id="countryCode"><option value="+62">+62</option></select><input class="phone" id="phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="81261xxx" required></div>
+        <div class="error" id="phoneError" aria-live="polite"></div>
 
-    // Email optional: if filled, must valid
-    if(email) {
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if(!emailPattern.test(email)) {
-        document.getElementById('emailError').textContent = 'Email tidak valid.';
-        valid = false;
-      }
-    }
+        <label for="referral">Kode Referral</label>
+        <input id="referral" name="referral" type="text" placeholder="Masukkan kode referral (opsional)">
 
-    // Phone validation simple (not empty, starts with +62 or 0 and min 9 digits)
-    const phonePattern = /^(?:\+62|0)[0-9]{8,}$/;
-    if(!phonePattern.test(phone)) {
-      document.getElementById('phoneError').textContent = 'No. Handphone tidak valid.';
-      valid = false;
-    }
+        <label for="bank">Bank / E-Wallet *</label>
+        <select id="bank" name="bank" required>
+          <option value="">Pilih Bank / E-Wallet</option>
+          <optgroup label="Bank">
+            <option value="BCA">BCA</option><option value="Mandiri">Mandiri</option><option value="BNI">BNI</option><option value="BRI">BRI</option><option value="BSI">BSI</option><option value="CIMB Niaga">CIMB Niaga</option><option value="Danamon">Danamon</option><option value="Permata">Permata</option>
+          </optgroup>
+          <optgroup label="E-Wallet">
+            <option value="DANA">DANA</option><option value="OVO">OVO</option><option value="GoPay">GoPay</option><option value="LinkAja">LinkAja</option><option value="ShopeePay">ShopeePay</option>
+          </optgroup>
+        </select>
+        <div class="error" id="bankError" aria-live="polite"></div>
 
-    // Fullname not empty
-    if(fullname.length === 0) {
-      document.getElementById('fullnameError').textContent = 'Nama Lengkap wajib diisi.';
-      valid = false;
-    }
+        <label for="accountNumber">Nomor Rekening Bank / ID E-Wallet *</label>
+        <input id="accountNumber" name="accountNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="Masukkan nomor rekening atau ID E-Wallet" required>
+        <div class="error" id="accountNumberError" aria-live="polite"></div>
 
-    // Bank selected
-    if(!bank) {
-      document.getElementById('bankError').textContent = 'Pilih Bank daftar pilihan bank dan ewallet.';
-      valid = false;
-    }
+        <label for="accountName">Nama Pemilik Rekening *</label>
+        <input id="accountName" name="accountName" type="text" autocomplete="off" placeholder="Masukkan nama pemilik rekening" required>
+        <div class="error" id="accountNameError" aria-live="polite"></div>
 
-    // Wajib mengisi salah satu identitas pembayaran.
-    if(accountNumber.length === 0 && ewalletId.length === 0) {
-      document.getElementById('accountNumberError').textContent = 'Isi nomor rekening atau ID E-Wallet.';
-      document.getElementById('ewalletIdError').textContent = 'Isi salah satu kolom sesuai metode pembayaran.';
-      valid = false;
-    }
+        <label for="captchaInput">Captcha *</label>
+        <div class="captcha-row"><input id="captchaInput" name="captchaInput" type="text" autocomplete="off" inputmode="numeric" maxlength="4" placeholder="Masukkan kode" required><span class="captcha-code" id="captchaCode" aria-label="Kode captcha"></span><button class="refresh" id="refreshCaptcha" type="button" aria-label="Ganti kode captcha">⟳</button></div>
+        <div class="error" id="captchaError" aria-live="polite"></div>
 
-    // Account Name required
-    if(accountName.length === 0) {
-      document.getElementById('accountNameError').textContent = 'Nama Rekening wajib diisi.';
-      valid = false;
-    }
-
-    // Validation Code required, simple check non empty
-    if(validationCode.length === 0) {
-      document.getElementById('validationCodeError').textContent = 'Kode validasi wajib diisi.';
-      valid = false;
-    }
-
-    // Checkbox agree
-    if(!agree) {
-      document.getElementById('agreeError').textContent = 'Anda harus menyetujui syarat & ketentuan.';
-      valid = false;
-    }
-
-    if(valid) {
-      alert('Pendaftaran berhasil (simulasi)');
-      this.reset();
-      window.location.href = 'halaman_WUKONG303_terintegrasi_deposit_withdraw_transaksi.html';
-    }
-  });
-</script>
-<script>
-const menuToggle=document.getElementById('menuToggle');
-const sideDrawer=document.getElementById('sideDrawer');
-const drawerBackdrop=document.getElementById('drawerBackdrop');
-/** @param {boolean} open */
-function setMenu(open){
-  sideDrawer.classList.toggle('open',open);
-  drawerBackdrop.classList.toggle('open',open);
-  menuToggle.setAttribute('aria-expanded',String(open));
-}
-menuToggle.addEventListener('click',()=>setMenu(!sideDrawer.classList.contains('open')));
-drawerBackdrop.addEventListener('click',()=>setMenu(false));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
-</script>
-<script defer="" src="assets/js/file.js"></script>
+        <label class="agree"><input id="agree" name="agree" type="checkbox"><span>Saya menyetujui <a href="index.html">Syarat &amp; Ketentuan</a>.</span></label>
+        <div class="error" id="agreeError" aria-live="polite"></div>
+        <button class="submit" type="submit">Buat Akun</button>
+        <div id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+      <div class="form-footer">Sudah punya akun? <a href="login.html">Login di sini</a></div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const form = document.getElementById('registerForm');
+      const codeNode = document.getElementById('captchaCode');
+      const message = document.getElementById('formMessage');
+      let captcha = '';
+      const makeCaptcha = () => {
+        captcha = String(Math.floor(1000 + Math.random() * 9000));
+        codeNode.textContent = captcha;
+        document.getElementById('captchaInput').value = '';
+      };
+      makeCaptcha();
+      document.getElementById('refreshCaptcha').addEventListener('click', makeCaptcha);
+      document.querySelectorAll('[data-toggle-password]').forEach(button => button.addEventListener('click', () => {
+        const field = document.getElementById(button.dataset.togglePassword);
+        const show = field.type === 'password';
+        field.type = show ? 'text' : 'password';
+        button.textContent = show ? 'Sembunyikan' : 'Perlihatkan';
+      }));
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        document.querySelectorAll('.error').forEach(node => node.textContent = '');
+        message.textContent = '';
+        const value = id => document.getElementById(id).value.trim();
+        const fail = (id, text) => { document.getElementById(id + 'Error').textContent = text; };
+        let valid = true;
+        if (value('username').length < 5 || value('username').length > 16) { fail('username', 'Nama pengguna harus 5–16 karakter.'); valid = false; }
+        if (document.getElementById('password').value.length < 6 || document.getElementById('password').value.length > 16) { fail('password', 'Kata sandi harus 6–16 karakter.'); valid = false; }
+        if (document.getElementById('password').value !== document.getElementById('confirmPassword').value) { fail('confirmPassword', 'Konfirmasi kata sandi tidak cocok.'); valid = false; }
+        if (!value('fullname')) { fail('fullname', 'Nama lengkap wajib diisi.'); valid = false; }
+        if (!/^[0-9]{8,15}$/.test(value('phone').replace(/[\s-]/g, ''))) { fail('phone', 'Masukkan nomor telepon yang valid.'); valid = false; }
+        if (!value('bank')) { fail('bank', 'Pilih bank atau e-wallet.'); valid = false; }
+        if (!value('accountNumber')) { fail('accountNumber', 'Nomor rekening atau ID e-wallet wajib diisi.'); valid = false; }
+        if (!value('accountName')) { fail('accountName', 'Nama pemilik wajib diisi.'); valid = false; }
+        if (value('captchaInput') !== captcha) { fail('captcha', 'Kode captcha tidak sesuai.'); valid = false; }
+        if (!document.getElementById('agree').checked) { fail('agree', 'Centang persetujuan terlebih dahulu.'); valid = false; }
+        if (!valid) return;
+        message.textContent = 'Validasi demo berhasil. Formulir tidak dikirim atau disimpan karena backend belum tersedia.';
+        message.style.cssText = 'background:#30280c;color:#ffe8a0;border:1px solid #98752e';
+        makeCaptcha();
+      });
+    })();
+  </script>
 </body>
 </html>
